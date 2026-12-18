@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_explore">Explorer</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="home_search_hint">Rechercher des villes, lignes et stations</string>
+    <string name="home_recent_title">Consultés récemment</string>
+    <string name="catalog_empty_title">Aucune ville disponible pour le moment</string>
+    <string name="catalog_empty_message">Les plans sont ajoutés dès que leurs licences sont vérifiées.</string>
+    <string name="explore_filter_all">Tous</string>
+    <string name="continent_africa">Afrique</string>
+    <string name="continent_asia">Asie</string>
+    <string name="continent_europe">Europe</string>
+    <string name="continent_north_america">Amérique du Nord</string>
+    <string name="continent_south_america">Amérique du Sud</string>
+    <string name="continent_oceania">Océanie</string>
+    <string name="favorites_empty_title">Aucun favori pour le moment</string>
+    <string name="favorites_empty_message">Touchez l’étoile d’une ville pour la retrouver ici.</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_system">Langue du système</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_offline_note">Tous les plans fonctionnent sans connexion Internet.</string>
+</resources>

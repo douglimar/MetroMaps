@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Esplora</string>
+    <string name="nav_favorites">Preferiti</string>
+    <string name="nav_settings">Impostazioni</string>
+    <string name="home_search_hint">Cerca città, linee e stazioni</string>
+    <string name="home_recent_title">Visti di recente</string>
+    <string name="catalog_empty_title">Ancora nessuna città disponibile</string>
+    <string name="catalog_empty_message">Le mappe vengono aggiunte quando le loro licenze sono verificate.</string>
+    <string name="explore_filter_all">Tutti</string>
+    <string name="continent_africa">Africa</string>
+    <string name="continent_asia">Asia</string>
+    <string name="continent_europe">Europa</string>
+    <string name="continent_north_america">Nord America</string>
+    <string name="continent_south_america">Sud America</string>
+    <string name="continent_oceania">Oceania</string>
+    <string name="favorites_empty_title">Ancora nessun preferito</string>
+    <string name="favorites_empty_message">Tocca la stella di una città per salvarla qui.</string>
+    <string name="settings_language">Lingua</string>
+    <string name="settings_language_system">Predefinita di sistema</string>
+    <string name="settings_about">Informazioni</string>
+    <string name="settings_version">Versione %1$s</string>
+    <string name="settings_offline_note">Tutte le mappe funzionano senza connessione a Internet.</string>
+</resources>

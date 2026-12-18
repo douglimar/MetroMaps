@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#49a3cf</color>
-    <color name="colorPrimaryDark">#4f90ae</color>
-    <color name="colorAccent">#ff6cbd</color>
-    <color name="colorOrange">#faa72b</color>
-    <color name="colorGreen">#23ab36</color>
-    <color name="colorBlue">#49a3cf</color>
-    <color name="colorYellow">#ffe851</color>
-    <color name="colorTransparentButton">#9a2e2e2e</color>
-    <color name="colorAfricaTransparentButton">#9aca6a02</color>
-    <color name="colorAmericaTransparentButton">#9a157142</color>
-    <color name="colorAsiaTransparentButton">#9ac91919</color>
-    <color name="colorEuropaTransparentButton">#9a59268f</color>
-    <color name="colorOceaniaTransparentButton">#9ab3a91f</color>
-    <color name="colorFavoritosTransparentButton">#9a56a5de</color>
-    <color name="colorWhite">#FFFFFF</color>
+    <color name="wmm_background">#F9F9FF</color>
+    <color name="wmm_splash_background">#F9F9FF</color>
+    <color name="wmm_icon_background">#FFFFFF</color>
+    <color name="wmm_line_blue">#1F4E8C</color>
+    <color name="wmm_signal_teal">#00897B</color>
+    <color name="wmm_platform_amber">#E08A00</color>
 </resources>

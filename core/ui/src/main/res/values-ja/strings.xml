@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">ホーム</string>
+    <string name="nav_explore">探す</string>
+    <string name="nav_favorites">お気に入り</string>
+    <string name="nav_settings">設定</string>
+    <string name="home_search_hint">都市・路線・駅を検索</string>
+    <string name="home_recent_title">最近見た都市</string>
+    <string name="catalog_empty_title">利用できる都市はまだありません</string>
+    <string name="catalog_empty_message">ライセンスの確認が済んだ路線図から追加されます。</string>
+    <string name="explore_filter_all">すべて</string>
+    <string name="continent_africa">アフリカ</string>
+    <string name="continent_asia">アジア</string>
+    <string name="continent_europe">ヨーロッパ</string>
+    <string name="continent_north_america">北アメリカ</string>
+    <string name="continent_south_america">南アメリカ</string>
+    <string name="continent_oceania">オセアニア</string>
+    <string name="favorites_empty_title">お気に入りはまだありません</string>
+    <string name="favorites_empty_message">都市の星をタップするとここに保存されます。</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_system">システムのデフォルト</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_offline_note">すべての路線図はインターネット接続なしで使えます。</string>
+</resources>

@@ -1,5 +1,19 @@
+# Gradle and build output
+.gradle/
+.kotlin/
+build/
+/captures
+
+# Local configuration: never commit
+local.properties
+keystore.properties
+*.jks
+*.keystore
+google-services.json
+
+# Android Studio
 *.iml
-.gradle
-/local.properties
-/.idea/workspace.xml
-/.idea/libraries
+.idea/
+.DS_Store
+.externalNativeBuild
+.cxx
