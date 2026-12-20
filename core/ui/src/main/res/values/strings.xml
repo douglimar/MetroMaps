@@ -77,4 +77,5 @@
         <item quantity="one">%d city was left out because its files failed the integrity check.</item>
         <item quantity="other">%d cities were left out because their files failed the integrity check.</item>
     </plurals>
+    <string name="viewer_transfers">Walking transfer to %1$s</string>
 </resources>

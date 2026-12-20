@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "database": {
     "version": 1,
-    "identityHash": "8269eec0fef2dd91ee644766a89d501b",
+    "identityHash": "4bd74582fedc66a17fca80e524264e6c",
     "entities": [
       {
         "tableName": "countries",
@@ -244,7 +244,7 @@
       },
       {
         "tableName": "stations",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `cityId` TEXT NOT NULL, `namesJson` TEXT NOT NULL, `lat` REAL NOT NULL, `lon` REAL NOT NULL, `linesJson` TEXT NOT NULL, `interchange` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `cityId` TEXT NOT NULL, `namesJson` TEXT NOT NULL, `lat` REAL NOT NULL, `lon` REAL NOT NULL, `linesJson` TEXT NOT NULL, `interchange` INTEGER NOT NULL, `transfersJson` TEXT NOT NULL, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -286,6 +286,12 @@
             "fieldPath": "interchange",
             "columnName": "interchange",
             "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transfersJson",
+            "columnName": "transfersJson",
+            "affinity": "TEXT",
             "notNull": true
           }
         ],
@@ -516,7 +522,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '8269eec0fef2dd91ee644766a89d501b')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '4bd74582fedc66a17fca80e524264e6c')"
     ]
   }
 }

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "buenos_aires",
+  "names": {
+    "en": "Buenos Aires",
+    "pt-BR": "Buenos Aires",
+    "es": "Buenos Aires",
+    "fr": "Buenos Aires",
+    "de": "Buenos Aires",
+    "it": "Buenos Aires",
+    "ja": "ブエノスアイレス",
+    "zh-CN": "布宜诺斯艾利斯"
+  },
+  "country": "AR",
+  "continent": "south_america",
+  "systems": [
+    "Subte de Buenos Aires"
+  ],
+  "operators": [
+    "Emova Movilidad S.A."
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 6,
+  "stationCount": 89,
+  "interchangeCount": 21,
+  "bounds": [
+    -34.64289,
+    -58.48685,
+    -34.55578,
+    -58.36938
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:30:51Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

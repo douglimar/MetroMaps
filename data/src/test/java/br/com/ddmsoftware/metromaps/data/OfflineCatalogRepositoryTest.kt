@@ -113,6 +113,15 @@ class OfflineCatalogRepositoryTest {
     }
 
     @Test
+    fun linkedStationsWithOtherNamesAreTransfers() = runBlocking {
+        val repo = repository()
+        repo.ensureLoaded()
+        val peru = repo.cityMap("buenos_aires")!!.stations.single { it.id == "buenos-aires-peru" }
+        assertTrue(peru.isInterchange)
+        assertTrue("buenos-aires-catedral" in peru.transferIds)
+    }
+
+    @Test
     fun unknownCityHasNoMap() = runBlocking {
         val repo = repository()
         repo.ensureLoaded()

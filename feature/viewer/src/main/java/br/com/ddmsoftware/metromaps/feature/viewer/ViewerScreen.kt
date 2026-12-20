@@ -181,6 +181,16 @@ fun ViewerScreen(onBack: () -> Unit, onOpenLine: (String) -> Unit, viewModel: Vi
                                     modifier = Modifier.padding(horizontal = 16.dp),
                                 )
                             }
+                            val transfers = st.transferIds.mapNotNull { id -> map.stations.firstOrNull { it.id == id } }
+                            if (transfers.isNotEmpty()) {
+                                Text(
+                                    stringResource(R.string.viewer_transfers, transfers.joinToString { it.name }),
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    modifier = Modifier
+                                        .padding(horizontal = 16.dp, vertical = 4.dp)
+                                        .clickable { viewModel.selectStation(transfers.first(), focus = true) },
+                                )
+                            }
                             Row(
                                 Modifier.horizontalScroll(rememberScrollState()).padding(16.dp),
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),

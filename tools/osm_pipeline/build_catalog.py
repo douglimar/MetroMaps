@@ -84,12 +84,29 @@ def overpass_query(city: dict) -> str:
     )
 
 
-def fetch(city: dict, refresh: bool) -> dict:
+def stop_area_query(city: dict) -> str:
+    """Stop areas (one station complex) and stop area groups (linked stations with
+    different names, such as Perú, Catedral and Bolívar in Buenos Aires) of the stops."""
+    s, w, n, e = city["bbox"]
+    routes = "|".join(re.escape(r) for r in city["routes"])
+    network = f'["network"~"{city["network_regex"]}"]' if city.get("network_regex") else ""
+    return (
+        "[out:json][timeout:180];"
+        f'rel["route"~"^({routes})$"]{network}({s},{w},{n},{e})->.r;'
+        "node(r.r)->.n;way(r.r)->.w;"
+        'rel(bn.n)["public_transport"="stop_area"]->.a;rel(bw.w)["public_transport"="stop_area"]->.b;'
+        "(.a;.b;)->.sa;.sa out body;"
+        'rel(br.sa)["public_transport"="stop_area_group"];out body;'
+    )
+
+
+def fetch(city: dict, refresh: bool, kind: str = "") -> dict:
     CACHE.mkdir(parents=True, exist_ok=True)
-    path = CACHE / f"{city['id']}.json"
+    path = CACHE / f"{city['id']}{kind}.json"
     if path.exists() and not refresh:
         return json.loads(path.read_text(encoding="utf-8"))
-    body = urllib.parse.urlencode({"data": overpass_query(city)}).encode()
+    query = stop_area_query(city) if kind == ".areas" else overpass_query(city)
+    body = urllib.parse.urlencode({"data": query}).encode()
     delay = 20
     for attempt in range(7):
         req = urllib.request.Request(OVERPASS_URL, data=body, headers={"User-Agent": USER_AGENT})
@@ -222,8 +239,19 @@ def write_json(path: Path, obj, compact: bool = False) -> None:
 
 # ---------------------------------------------------------------------------- build
 
-def build_city(city: dict, countries: dict, raw: dict) -> dict:
+def build_city(city: dict, countries: dict, raw: dict, areas: dict | None = None) -> dict:
     elements = raw["elements"]
+    # Stop area membership: stops in one stop_area are one station whatever their names;
+    # stations whose stop areas share a stop_area_group are marked as interchanges.
+    area_of: dict[tuple[str, int], int] = {}
+    group_of_area: dict[int, int] = {}
+    for e in (areas or {}).get("elements", []):
+        kind = e.get("tags", {}).get("public_transport")
+        for m in e.get("members", []):
+            if kind == "stop_area" and m["type"] in ("node", "way"):
+                area_of.setdefault((m["type"], m["ref"]), e["id"])
+            elif kind == "stop_area_group" and m["type"] == "relation":
+                group_of_area.setdefault(m["ref"], e["id"])
     nodes = {e["id"]: e for e in elements if e["type"] == "node"}
     platform_ways = {e["id"]: e for e in elements if e["type"] == "way"}
     routes = {e["id"]: e for e in elements if e["type"] == "relation" and e.get("tags", {}).get("type") == "route"}
@@ -250,7 +278,7 @@ def build_city(city: dict, countries: dict, raw: dict) -> dict:
         g["osm"] += [f"relation/{rid}" for rid in g["routes"]]
 
     # Resolve every stop of every variant to a named point.
-    def variant_stops(rel: dict) -> list[tuple[str, dict, tuple[float, float]]]:
+    def variant_stops(rel: dict) -> list[tuple[str, dict, tuple[float, float], int | None]]:
         out = []
         members = rel.get("members", [])
         for i, m in enumerate(members):
@@ -266,6 +294,10 @@ def build_city(city: dict, countries: dict, raw: dict) -> dict:
                 continue
             tags = node.get("tags", {})
             name, name_tags = tags.get("name"), tags
+            area = area_of.get(("node", m["ref"]))
+            for nxt in members[i + 1:i + 3]:
+                if area is None and nxt.get("role") in PLATFORM_ROLES:
+                    area = area_of.get((nxt["type"], nxt["ref"]))
             if not name:
                 # PTv2 lists each stop followed by its platform: borrow the platform's name.
                 for nxt in members[i + 1:i + 3]:
@@ -276,24 +308,33 @@ def build_city(city: dict, countries: dict, raw: dict) -> dict:
                             break
             if not name:
                 continue
-            out.append((name, name_tags, (node["lon"], node["lat"])))
+            out.append((name, name_tags, (node["lon"], node["lat"]), area))
         return out
 
     # Cluster stops into stations: same normalised name within MERGE_STATION_METERS.
     stations: list[dict] = []
     by_name: dict[str, list[int]] = defaultdict(list)
+    by_area: dict[int, int] = {}
 
-    def station_for(name: str, tags: dict, pt: tuple[float, float]) -> int:
+    def station_for(name: str, tags: dict, pt: tuple[float, float], area: int | None) -> int:
         key = normalize_name(name)
-        for idx in by_name[key]:
-            if meters(stations[idx]["_center"], pt) <= MERGE_STATION_METERS:
-                st = stations[idx]
-                st["_points"].append(pt)
-                for k, v in localized_names(tags, name).items():
-                    st["_names"].setdefault(k, v)
-                return idx
-        stations.append({"_name": name, "_names": localized_names(tags, name), "_points": [pt], "_center": pt, "_lines": set()})
+        idx = by_area.get(area) if area is not None else None
+        if idx is None:
+            idx = next((i for i in by_name[key] if meters(stations[i]["_center"], pt) <= MERGE_STATION_METERS), None)
+        if idx is not None:
+            st = stations[idx]
+            st["_points"].append(pt)
+            for k, v in localized_names(tags, name).items():
+                st["_names"].setdefault(k, v)
+            if area is not None:
+                by_area.setdefault(area, idx)
+                st["_areas"].add(area)
+            return idx
+        stations.append({"_name": name, "_names": localized_names(tags, name), "_points": [pt], "_center": pt,
+                         "_lines": set(), "_areas": {area} if area is not None else set()})
         by_name[key].append(len(stations) - 1)
+        if area is not None:
+            by_area[area] = len(stations) - 1
         return len(stations) - 1
 
     lines_out = []
@@ -305,8 +346,8 @@ def build_city(city: dict, countries: dict, raw: dict) -> dict:
         for rid in g["routes"]:
             rel = routes[rid]
             seq = []
-            for name, tags, pt in variant_stops(rel):
-                idx = station_for(name, tags, pt)
+            for name, tags, pt, area in variant_stops(rel):
+                idx = station_for(name, tags, pt, area)
                 if not seq or seq[-1] != idx:
                     seq.append(idx)
             if seq:
@@ -365,11 +406,24 @@ def build_city(city: dict, countries: dict, raw: dict) -> dict:
             sid += "-x"
         used_station_ids.add(sid)
         st["id"] = sid
-    stations_out = [
-        {"id": st["id"], "name": st["_names"], "lat": st["lat"], "lon": st["lon"],
-         "lines": sorted(st["_lines"]), "interchange": len(st["_lines"]) > 1}
-        for st in stations if st["_lines"]
-    ]
+    # Linked stations (same stop_area_group, served by other lines) count as interchanges.
+    by_group: dict[int, list[int]] = defaultdict(list)
+    for i, st in enumerate(stations):
+        for g in {group_of_area[a] for a in st["_areas"] if a in group_of_area}:
+            by_group[g].append(i)
+    transfers: dict[int, set[int]] = defaultdict(set)
+    for members in by_group.values():
+        for i in members:
+            transfers[i].update(j for j in members if j != i and stations[j]["_lines"] - stations[i]["_lines"])
+    stations_out = []
+    for i, st in enumerate(stations):
+        if not st["_lines"]:
+            continue
+        record = {"id": st["id"], "name": st["_names"], "lat": st["lat"], "lon": st["lon"],
+                  "lines": sorted(st["_lines"]), "interchange": len(st["_lines"]) > 1 or bool(transfers[i])}
+        if transfers[i]:
+            record["transfers"] = sorted(stations[j]["id"] for j in transfers[i])
+        stations_out.append(record)
     stations_out.sort(key=lambda s: normalize_name(s["name"]["default"]))
     for line in lines_out:
         variants = [[stations[i]["id"] for i in v] for v in line.pop("_variants")]
@@ -466,7 +520,9 @@ def write_manifest(cities_cfg: list[dict], countries: dict) -> None:
     versions = sorted(e["version"] for e in entries)
     manifest = {
         "schemaVersion": SCHEMA_VERSION,
-        "catalogVersion": versions[-1] if versions else None,
+        # Changes whenever any bundled file changes, so the app reimports exactly then.
+        "catalogVersion": (f"{versions[-1]}-" + hashlib.sha256(
+            "".join(f["sha256"] for e in entries for f in e["files"]).encode()).hexdigest()[:12]) if versions else None,
         "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "cities": entries,
     }
@@ -484,18 +540,37 @@ def main() -> None:
 
     cfg = json.loads((DATA / "cities.json").read_text(encoding="utf-8"))["cities"]
     countries = json.loads((DATA / "countries.json").read_text(encoding="utf-8"))
-    selected = [c for c in cfg if not args.cities or c["id"] in args.cities]
+    by_city = {c["id"]: c for c in cfg}
+    unknown = [c for c in args.cities if c not in by_city]
+    if unknown:
+        sys.exit(f"unknown city ids: {', '.join(unknown)}")
+    selected = [by_city[c] for c in args.cities] if args.cities else cfg
     reg_path = DATA / "sources_registry.json"
     registry = json.loads(reg_path.read_text(encoding="utf-8")) if reg_path.exists() else {"datasets": []}
     by_id = {d["id"]: d for d in registry["datasets"]}
     today = dt.date.today().isoformat()
 
+    failed: list[str] = []
     if not args.manifest_only:
         for i, city in enumerate(selected):
             cached = (CACHE / f"{city['id']}.json").exists()
             print(f"[{i + 1}/{len(selected)}] {city['id']}", file=sys.stderr)
-            raw = fetch(city, args.refresh)
-            built = build_city(city, countries, raw)
+            try:
+                raw = fetch(city, args.refresh)
+            except RuntimeError as exc:
+                # Keep going; the city keeps its previous assets (if any) and can be retried.
+                print(f"  {exc}; skipped", file=sys.stderr)
+                failed.append(city["id"])
+                continue
+            areas_cached = (CACHE / f"{city['id']}.areas.json").exists()
+            try:
+                areas = fetch(city, args.refresh, kind=".areas")
+            except RuntimeError as exc:
+                print(f"  {exc}; stop areas skipped", file=sys.stderr)
+                areas, failed = None, failed + [f"{city['id']} (stop areas)"]
+            if not areas_cached:
+                time.sleep(5)
+            built = build_city(city, countries, raw, areas)
             c = built["city"]
             if c["lineCount"] == 0 or c["stationCount"] == 0:
                 print(f"  {city['id']}: no usable lines or stations, skipped", file=sys.stderr)
@@ -516,6 +591,8 @@ def main() -> None:
     }
     write_json(reg_path, registry)
     write_manifest(cfg, countries)
+    if failed:
+        print(f"Not downloaded: {', '.join(failed)}. Run again to retry.", file=sys.stderr)
 
 
 if __name__ == "__main__":

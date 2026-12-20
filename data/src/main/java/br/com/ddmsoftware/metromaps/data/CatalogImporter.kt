@@ -52,6 +52,7 @@ internal class CatalogImporter(private val dao: CatalogDao) {
                 stations += StationEntity(
                     id = s.id, cityId = c.id, namesJson = JsonColumns.encodeNames(s.name), lat = s.lat, lon = s.lon,
                     linesJson = JsonColumns.encodeList(s.lines), interchange = s.interchange,
+                    transfersJson = JsonColumns.encodeList(s.transfers),
                 )
                 search += SearchEntity("station", s.id, c.id, indexText(s.name.values))
             }

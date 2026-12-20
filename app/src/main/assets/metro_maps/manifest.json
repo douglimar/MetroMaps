@@ -1,8 +1,272 @@
 {
   "schemaVersion": 1,
   "catalogVersion": "2026.12.20",
-  "generatedAt": "2026-12-20T02:02:17Z",
+  "generatedAt": "2026-12-20T02:39:35Z",
   "cities": [
+    {
+      "id": "sao_paulo",
+      "path": "metro_maps/south_america/sao_paulo",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 809,
+          "sha256": "2b79b1097a5a05f8e5bdecd8e6b2a7a2f0dea7a23e283af153625182b3d38362"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 22826,
+          "sha256": "6847f82ec1b8c0417e4fa58baa5cd50c566cccdab0c41e1c81358699fd9ee0a4"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 14474,
+          "sha256": "e578360bffa2bc8a93c5840a4d47e620dd0f38e8fe5fc30984614772b0238178"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 1300,
+          "sha256": "e32c7c8f83cc3d04d69b4fc208473828efd79bec3abdb6d9d7b73474d784eedd"
+        }
+      ]
+    },
+    {
+      "id": "rio_de_janeiro",
+      "path": "metro_maps/south_america/rio_de_janeiro",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 765,
+          "sha256": "b30637932325aecbafe23463e39f8125b3abb8b867bcd2c2bf199f149df5d463"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 11716,
+          "sha256": "eb3b4086209b5a7f47cae43211008af82c128fe090547281e9af6451eb75433a"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 7409,
+          "sha256": "0325f3c8a5edc5780d4cabbc389bc7503d3accbecff2545cec045ab8673f185b"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 876,
+          "sha256": "7a588740efbf4afa63d81555e14b7007b614fc2bcf7ce21e591cc7ca51e2abf2"
+        }
+      ]
+    },
+    {
+      "id": "santiago",
+      "path": "metro_maps/south_america/santiago",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 722,
+          "sha256": "7af20ca866b7b370af418e45fb6f8f5cd9fa93a32c48e80e42f2bde6b4e88c38"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 21506,
+          "sha256": "3f11a9ab98282effed94f4c2f4a988dd3b2b4b20302c060f1ba17ffd276963d0"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 18075,
+          "sha256": "e7d5eb9171689fdb470364e7f5aaa025e04c77ad25c16407939f7630478c551a"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 1586,
+          "sha256": "a9c58a1b6b7606c3d01f82d8ea9b83abfb11046238959380f02ac8f671420cdb"
+        }
+      ]
+    },
+    {
+      "id": "buenos_aires",
+      "path": "metro_maps/south_america/buenos_aires",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 760,
+          "sha256": "f8708918b08f295f31e4c74bbbcaba27848e753b5dbf132c6f844fd66be3146b"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 11076,
+          "sha256": "6b0425d1e5ea8196797767674fa36bcb682f57278aa671265139569d4c9fa8ad"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 14350,
+          "sha256": "121db3a96c8bbf195e183acc63a1acd71856d3796a65c48ed82e4e716f914b11"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 1124,
+          "sha256": "3d6875a44dd988d0a25f70690e1618b3865282a685fb61bf4b09dcc8ce354241"
+        }
+      ]
+    },
+    {
+      "id": "mexico_city",
+      "path": "metro_maps/north_america/mexico_city",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 755,
+          "sha256": "10254beb80bd6806d2d7ca8641a647dd8f57bceb1a61cf594ea65a9ffdc07be7"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 22780,
+          "sha256": "cd7ceb9ca758653e611c27e7fea40abe4bec9d6246233601d1dec0e77745686f"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 24892,
+          "sha256": "d60ab491dd6d9ba161b0ac3dffd3ac6605c7f37a9335393275f8ceac54ad589b"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 1626,
+          "sha256": "c418c5d4853e342a13778728d219710a4128df1eee3948433c679b410e211a39"
+        }
+      ]
+    },
+    {
+      "id": "new_york",
+      "path": "metro_maps/north_america/new_york",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 938,
+          "sha256": "ef7d96a77f2b518fb3adbd52e758b21fdb26687c956beb185c9b8ebffb960d24"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 163137,
+          "sha256": "864fdbd2fc8b8ca7ce36a988d74ebfee14bd6d2ee8ed3ea7694f0946c8441e08"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 74982,
+          "sha256": "d7ac5179f4fa980aa8d15aaf848c440d313cece0ac2c3aec52aa394797339d07"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 5101,
+          "sha256": "ac4b0ec2d27e9120b6546315008d4ac5dfe340c8506957a16873fab7b5c45ba3"
+        }
+      ]
+    },
+    {
+      "id": "washington_dc",
+      "path": "metro_maps/north_america/washington_dc",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 792,
+          "sha256": "e5a40d6c5f22f3d6c1a86b7d10b2c6cc75434017f84a9b601cfb6da5ae5d1323"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 44072,
+          "sha256": "284308293caa552a74bda544471b0d1ca1e0d4a63277e42ec06efc8b6db4a178"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 15225,
+          "sha256": "e822cb4832620209020a548c6aabf5a9919e8aaaea949fca712e14462c713d62"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 1242,
+          "sha256": "9adef47175588725ecf062495a5591bd35c73ba337e1a6462a80ef27409b489f"
+        }
+      ]
+    },
+    {
+      "id": "toronto",
+      "path": "metro_maps/north_america/toronto",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 686,
+          "sha256": "21357dae0344605112ff87129824eea68430bde46b4343a3ef9e73d6c0a2d8e0"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 8602,
+          "sha256": "56cfe489137ec9fee58fb6808ac4425c50426bb63c6d34550b2144f7b20e1167"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 9198,
+          "sha256": "2b381484e7a2ffebd47661e5c4fe9fdede5c69a287e0ac263d7cb082a98ad161"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 875,
+          "sha256": "c8f5f7566b42fa5065bbd25b8662e8a6963fa4e4d6e5b9e0d1d47a844d00fd45"
+        }
+      ]
+    },
     {
       "id": "lisbon",
       "path": "metro_maps/europe/lisbon",

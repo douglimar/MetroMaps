@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "washington_dc",
+  "names": {
+    "en": "Washington, D.C.",
+    "pt-BR": "Washington, D.C.",
+    "es": "Washington D. C.",
+    "fr": "Washington",
+    "de": "Washington, D.C.",
+    "it": "Washington",
+    "ja": "ワシントンD.C.",
+    "zh-CN": "华盛顿哥伦比亚特区"
+  },
+  "country": "US",
+  "continent": "north_america",
+  "systems": [
+    "Washington Metro"
+  ],
+  "operators": [
+    "Washington Metropolitan Area Transit Authority"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 6,
+  "stationCount": 92,
+  "interchangeCount": 40,
+  "bounds": [
+    38.76601,
+    -77.4917,
+    39.12116,
+    -76.84367
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:33:44Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

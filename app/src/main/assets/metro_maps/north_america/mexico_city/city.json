@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "mexico_city",
+  "names": {
+    "en": "Mexico City",
+    "pt-BR": "Cidade do México",
+    "es": "Ciudad de México",
+    "fr": "Mexico",
+    "de": "Mexiko-Stadt",
+    "it": "Città del Messico",
+    "ja": "メキシコシティ",
+    "zh-CN": "墨西哥城"
+  },
+  "country": "MX",
+  "continent": "north_america",
+  "systems": [
+    "STC Metro"
+  ],
+  "operators": [
+    "Sistema de Transporte Colectivo"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 12,
+  "stationCount": 169,
+  "interchangeCount": 24,
+  "bounds": [
+    19.28607,
+    -99.21598,
+    19.53495,
+    -98.96066
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:31:50Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

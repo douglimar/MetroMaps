@@ -73,4 +73,5 @@
     <plurals name="catalog_rejected">
         <item quantity="other">%d 座城市的文件未通过完整性检查，已被排除。</item>
     </plurals>
+    <string name="viewer_transfers">步行换乘：%1$s</string>
 </resources>

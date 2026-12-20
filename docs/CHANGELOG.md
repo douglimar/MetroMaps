@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.0.0-dev: delivery E3, maps and data (unreleased)
+
+- Offline catalog of metro systems built from OpenStreetMap (ODbL 1.0) by
+  `tools/osm_pipeline/build_catalog.py`; bundled under `assets/metro_maps/` with a
+  manifest holding each file's size and SHA-256.
+- Start-up check of every bundled file. A damaged city is rejected and reported; the rest
+  of the catalog loads.
+- Room database (catalog, favorites, recents) with an FTS4 search index; accent-insensitive
+  search over cities, lines and stations, with substring search for CJK and Thai.
+- Geographic map viewer drawn with Compose Canvas: pinch and double-tap zoom, pan, line
+  filter, station search, station card, fit to screen, full screen and OSM attribution.
+- New screens: city details (lines, sources, share), line details (stations, branches),
+  map viewer. Home, Explore and Favorites now show the real catalog.
+- Favorites from v1.x are migrated by city name on first start.
+- New modules: `:domain`, `:database`, `:catalog`, `:data`, `:maps`, `:feature:city`,
+  `:feature:viewer`.
+- Docs: `DATA_SOURCES_AND_LICENSES.md`, `OFFLINE_MAPS.md`, `data/sources_registry.json`.
+- Tests: domain, catalog integrity, map projection, repository (Robolectric, against the
+  real bundled assets).
+
 ## 2.0.0-dev: delivery E1, project base (unreleased)
 
 - Rewrote the project in Kotlin with Jetpack Compose and Material 3; Gradle 9.9 with

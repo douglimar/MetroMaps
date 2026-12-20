@@ -81,4 +81,5 @@
         <item quantity="other">%d cidades foram omitidas porque seus arquivos não passaram na verificação de integridade.</item>
         <item quantity="many">%d cidades foram omitidas porque seus arquivos não passaram na verificação de integridade.</item>
     </plurals>
+    <string name="viewer_transfers">Baldeação a pé para %1$s</string>
 </resources>

@@ -77,4 +77,5 @@
         <item quantity="one">%d Stadt wurde ausgelassen, weil ihre Dateien die Integritätsprüfung nicht bestanden.</item>
         <item quantity="other">%d Städte wurden ausgelassen, weil ihre Dateien die Integritätsprüfung nicht bestanden.</item>
     </plurals>
+    <string name="viewer_transfers">Fußweg zum Umstieg: %1$s</string>
 </resources>

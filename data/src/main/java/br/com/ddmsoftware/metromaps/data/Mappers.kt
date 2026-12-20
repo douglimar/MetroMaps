@@ -69,6 +69,7 @@ internal fun StationEntity.toSummary(lang: String) = StationSummary(
     lon = lon,
     lineIds = JsonColumns.decodeList(linesJson),
     isInterchange = interchange,
+    transferIds = JsonColumns.decodeList(transfersJson),
 )
 
 internal fun SourceEntity.toDomain() = DataSource(

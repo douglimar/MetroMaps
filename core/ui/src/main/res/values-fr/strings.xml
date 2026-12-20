@@ -81,4 +81,5 @@
         <item quantity="other">%d villes ont été exclues : leurs fichiers n’ont pas passé le contrôle d’intégrité.</item>
         <item quantity="many">%d villes ont été exclues : leurs fichiers n’ont pas passé le contrôle d’intégrité.</item>
     </plurals>
+    <string name="viewer_transfers">Correspondance à pied vers %1$s</string>
 </resources>

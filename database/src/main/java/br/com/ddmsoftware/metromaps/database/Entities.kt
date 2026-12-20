@@ -61,6 +61,7 @@ data class StationEntity(
     val lon: Double,
     val linesJson: String,
     val interchange: Boolean,
+    val transfersJson: String = "[]",
 )
 
 @Entity(tableName = "sources", indices = [Index("cityId")])

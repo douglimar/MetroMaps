@@ -78,6 +78,8 @@ data class StationSummary(
     val lon: Double,
     val lineIds: List<String>,
     val isInterchange: Boolean,
+    /** Differently named stations reachable by a walking transfer. */
+    val transferIds: List<String> = emptyList(),
 )
 
 data class DataSource(

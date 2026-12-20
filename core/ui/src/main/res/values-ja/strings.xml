@@ -73,4 +73,5 @@
     <plurals name="catalog_rejected">
         <item quantity="other">整合性チェックに失敗したため、%d 都市を除外しました。</item>
     </plurals>
+    <string name="viewer_transfers">徒歩で乗り換え：%1$s</string>
 </resources>

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "new_york",
+  "names": {
+    "en": "New York",
+    "pt-BR": "Nova York",
+    "es": "Nueva York",
+    "fr": "New York",
+    "de": "New York",
+    "it": "New York",
+    "ja": "ニューヨーク",
+    "zh-CN": "纽约"
+  },
+  "country": "US",
+  "continent": "north_america",
+  "systems": [
+    "NYC Subway",
+    "PATH",
+    "Staten Island Railway"
+  ],
+  "operators": [
+    "Metropolitan Transportation Authority",
+    "Port Authority of New York and New Jersey",
+    "New York City Transit Authority",
+    "Staten Island Rapid Transit Operating Authority",
+    "MTA New York City Transit"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 34,
+  "stationCount": 455,
+  "interchangeCount": 278,
+  "bounds": [
+    40.51237,
+    -74.25254,
+    40.90377,
+    -73.75432
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:33:44Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

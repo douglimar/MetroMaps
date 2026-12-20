@@ -90,6 +90,8 @@ data class StationEntry(
     val lon: Double,
     val lines: List<String> = emptyList(),
     val interchange: Boolean = false,
+    /** Stations with another name linked to this one by a walking transfer (OSM stop_area_group). */
+    val transfers: List<String> = emptyList(),
 )
 
 @Serializable
