@@ -17,3 +17,4 @@ google-services.json
 .DS_Store
 .externalNativeBuild
 .cxx
+tools/.cache/

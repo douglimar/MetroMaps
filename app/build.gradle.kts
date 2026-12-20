@@ -56,6 +56,9 @@ dependencies {
     implementation(project(":feature:explore"))
     implementation(project(":feature:favorites"))
     implementation(project(":feature:settings"))
+    implementation(project(":feature:city"))
+    implementation(project(":feature:viewer"))
+    implementation(project(":data"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.12.20",
+  "generatedAt": "2026-12-20T02:02:17Z",
+  "cities": [
+    {
+      "id": "lisbon",
+      "path": "metro_maps/europe/lisbon",
+      "version": "2026.12.20",
+      "license": "ODbL-1.0",
+      "source": "OpenStreetMap",
+      "files": [
+        {
+          "name": "city.json",
+          "format": "application/json",
+          "size": 691,
+          "sha256": "513c3503e50419a12281a09a49e6377c15b477109e01f8ce8fa449c18bc6d16f"
+        },
+        {
+          "name": "lines.json",
+          "format": "application/json",
+          "size": 10311,
+          "sha256": "4f12295909146929613020ef907d87e92d42d336309f4651baa3d3107583c04d"
+        },
+        {
+          "name": "stations.json",
+          "format": "application/json",
+          "size": 6877,
+          "sha256": "f989272254d691a4c5e4f8765cde294714bb50e3c56f5af3624947adc07bc831"
+        },
+        {
+          "name": "attribution.json",
+          "format": "application/json",
+          "size": 958,
+          "sha256": "88da5cb317ed2a7edd88763580c9e7aa1a5b7cac303d0071efb991678518fa8a"
+        }
+      ]
+    }
+  ]
+}

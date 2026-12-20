@@ -22,6 +22,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.foundation.clickable
+import androidx.compose.material.icons.outlined.Copyright
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.core.os.LocaleListCompat
@@ -76,6 +79,17 @@ fun SettingsScreen(
                 leadingContent = { Icon(Icons.Outlined.CloudOff, contentDescription = null) },
             ) {
                 Text(stringResource(R.string.settings_offline_note))
+            }
+        }
+        item {
+            val uriHandler = LocalUriHandler.current
+            ListItem(
+                // Opens the OSM copyright page in the browser only when the user taps it.
+                modifier = Modifier.clickable { uriHandler.openUri("https://www.openstreetmap.org/copyright") },
+                leadingContent = { Icon(Icons.Outlined.Copyright, contentDescription = null) },
+                supportingContent = { Text(stringResource(R.string.settings_osm_attribution)) },
+            ) {
+                Text(stringResource(R.string.settings_data_sources))
             }
         }
         item {

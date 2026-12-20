@@ -25,6 +25,7 @@ android {
 }
 
 dependencies {
+    api(project(":domain"))
     api(platform(libs.compose.bom))
     api(libs.compose.ui)
     api(libs.compose.ui.graphics)

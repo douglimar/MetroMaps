@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "santiago",
+  "names": {
+    "en": "Santiago",
+    "pt-BR": "Santiago",
+    "es": "Santiago",
+    "fr": "Santiago",
+    "de": "Santiago de Chile",
+    "it": "Santiago del Cile",
+    "ja": "サンティアゴ",
+    "zh-CN": "圣地亚哥"
+  },
+  "country": "CL",
+  "continent": "south_america",
+  "systems": [
+    "Metro de Santiago"
+  ],
+  "operators": [
+    "Metro S.A."
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 7,
+  "stationCount": 126,
+  "interchangeCount": 17,
+  "bounds": [
+    -33.61611,
+    -70.75745,
+    -33.36531,
+    -70.54499
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:15:14Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

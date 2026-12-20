@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "lisbon",
+  "names": {
+    "en": "Lisbon",
+    "pt-BR": "Lisboa",
+    "es": "Lisboa",
+    "fr": "Lisbonne",
+    "de": "Lissabon",
+    "it": "Lisbona",
+    "ja": "リスボン",
+    "zh-CN": "里斯本"
+  },
+  "country": "PT",
+  "continent": "europe",
+  "systems": [
+    "Metropolitano de Lisboa"
+  ],
+  "operators": [
+    "Metropolitano de Lisboa"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 4,
+  "stationCount": 50,
+  "interchangeCount": 6,
+  "bounds": [
+    38.70607,
+    -9.22414,
+    38.79328,
+    -9.0992
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:01:00Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}
