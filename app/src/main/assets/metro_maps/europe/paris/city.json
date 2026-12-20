@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "paris",
+  "names": {
+    "en": "Paris",
+    "pt-BR": "Paris",
+    "es": "París",
+    "fr": "Paris",
+    "de": "Paris",
+    "it": "Parigi",
+    "ja": "パリ",
+    "zh-CN": "巴黎"
+  },
+  "country": "FR",
+  "continent": "europe",
+  "systems": [
+    "Métro de Paris"
+  ],
+  "operators": [
+    "RATP"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 17,
+  "stationCount": 324,
+  "interchangeCount": 64,
+  "bounds": [
+    48.72775,
+    2.2277,
+    48.94661,
+    2.48036
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:19:30Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_explore">Explorer</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="home_search_hint">Rechercher des villes, lignes et stations</string>
+    <string name="home_recent_title">Consultés récemment</string>
+    <string name="catalog_empty_title">Aucune ville disponible pour le moment</string>
+    <string name="catalog_empty_message">Les plans sont ajoutés dès que leurs licences sont vérifiées.</string>
+    <string name="explore_filter_all">Tous</string>
+    <string name="continent_africa">Afrique</string>
+    <string name="continent_asia">Asie</string>
+    <string name="continent_europe">Europe</string>
+    <string name="continent_north_america">Amérique du Nord</string>
+    <string name="continent_south_america">Amérique du Sud</string>
+    <string name="continent_oceania">Océanie</string>
+    <string name="favorites_empty_title">Aucun favori pour le moment</string>
+    <string name="favorites_empty_message">Touchez l’étoile d’une ville pour la retrouver ici.</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_language_system">Langue du système</string>
+    <string name="settings_about">À propos</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_offline_note">Tous les plans fonctionnent sans connexion Internet.</string>
+    <string name="home_cities_title">Villes</string>
+    <string name="home_view_list">Affichage en liste</string>
+    <string name="home_view_cards">Affichage en cartes</string>
+    <string name="search_results_cities">Villes</string>
+    <string name="search_results_lines">Lignes</string>
+    <string name="search_results_stations">Stations</string>
+    <string name="search_no_results">Aucun résultat pour « %1$s »</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="favorite_add">Ajouter aux favoris</string>
+    <string name="favorite_remove">Retirer des favoris</string>
+    <string name="city_view_map">Voir le plan</string>
+    <string name="city_share">Partager</string>
+    <string name="city_systems">Réseau de transport</string>
+    <string name="city_operators">Exploitants</string>
+    <string name="city_data_version">Données mises à jour le %1$s</string>
+    <string name="city_sources">Sources et licence</string>
+    <string name="city_license">Licence : %1$s</string>
+    <string name="city_lines_title">Lignes</string>
+    <string name="city_not_found">Cette ville n’est pas dans le catalogue.</string>
+    <string name="line_stations_title">Stations</string>
+    <string name="line_interchange">Correspondance</string>
+    <string name="line_branch">Branche %1$d</string>
+    <string name="line_show_on_map">Voir la ligne sur le plan</string>
+    <string name="viewer_search_station">Trouver une station</string>
+    <string name="viewer_fit">Ajuster à l’écran</string>
+    <string name="viewer_fullscreen">Plein écran</string>
+    <string name="viewer_exit_fullscreen">Quitter le plein écran</string>
+    <string name="viewer_all_lines">Toutes les lignes</string>
+    <string name="viewer_map_description">Plan du métro de %1$s</string>
+    <string name="viewer_error">Impossible d’ouvrir ce plan : son fichier est manquant ou endommagé.</string>
+    <string name="viewer_attribution">© Contributeurs d’OpenStreetMap</string>
+    <string name="back">Retour</string>
+    <string name="catalog_loading">Préparation des plans…</string>
+    <string name="catalog_failed">Impossible de lire les plans inclus. Réinstallez l’application pour les restaurer.</string>
+    <string name="explore_countries">Pays</string>
+    <string name="share_chooser">Partager la ville</string>
+    <string name="share_text">%1$s, %2$s\n%3$s\nLignes : %4$d · Stations : %5$d\nDonnées cartographiques © Contributeurs d’OpenStreetMap (ODbL)</string>
+    <string name="settings_data_sources">Sources des données</string>
+    <string name="settings_osm_attribution">Lignes, stations et plans géographiques : © Contributeurs d’OpenStreetMap, disponibles sous licence Open Database License (ODbL 1.0).</string>
+    <plurals name="city_line_count">
+        <item quantity="one">%d ligne</item>
+        <item quantity="other">%d lignes</item>
+        <item quantity="many">%d lignes</item>
+    </plurals>
+    <plurals name="city_station_count">
+        <item quantity="one">%d station</item>
+        <item quantity="other">%d stations</item>
+        <item quantity="many">%d stations</item>
+    </plurals>
+    <plurals name="city_interchange_count">
+        <item quantity="one">%d correspondance</item>
+        <item quantity="other">%d correspondances</item>
+        <item quantity="many">%d correspondances</item>
+    </plurals>
+    <plurals name="catalog_rejected">
+        <item quantity="one">%d ville a été exclue : ses fichiers n’ont pas passé le contrôle d’intégrité.</item>
+        <item quantity="other">%d villes ont été exclues : leurs fichiers n’ont pas passé le contrôle d’intégrité.</item>
+        <item quantity="many">%d villes ont été exclues : leurs fichiers n’ont pas passé le contrôle d’intégrité.</item>
+    </plurals>
+    <string name="viewer_transfers">Correspondance à pied vers %1$s</string>
+</resources>

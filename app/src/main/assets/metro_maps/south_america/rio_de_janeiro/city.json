@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "rio_de_janeiro",
+  "names": {
+    "en": "Rio de Janeiro",
+    "pt-BR": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro",
+    "de": "Rio de Janeiro",
+    "it": "Rio de Janeiro",
+    "ja": "リオデジャネイロ",
+    "zh-CN": "里约热内卢"
+  },
+  "country": "BR",
+  "continent": "south_america",
+  "systems": [
+    "Metrô Rio"
+  ],
+  "operators": [
+    "Metrô Rio",
+    "MetrôRio"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 3,
+  "stationCount": 40,
+  "interchangeCount": 11,
+  "bounds": [
+    -23.00709,
+    -43.36553,
+    -22.80628,
+    -43.17492
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:13:01Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

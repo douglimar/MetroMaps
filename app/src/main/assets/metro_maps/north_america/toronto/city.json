@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "toronto",
+  "names": {
+    "en": "Toronto",
+    "pt-BR": "Toronto",
+    "es": "Toronto",
+    "fr": "Toronto",
+    "de": "Toronto",
+    "it": "Toronto",
+    "ja": "トロント",
+    "zh-CN": "多伦多"
+  },
+  "country": "CA",
+  "continent": "north_america",
+  "systems": [
+    "TTC"
+  ],
+  "operators": [
+    "Toronto Transit Commission"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 3,
+  "stationCount": 70,
+  "interchangeCount": 4,
+  "bounds": [
+    43.63703,
+    -79.53618,
+    43.79421,
+    -79.26372
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:34:56Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

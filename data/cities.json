@@ -1,0 +1,633 @@
+{
+  "_comment": "Cities to build with tools/osm_pipeline. bbox is [south, west, north, east]. routes are OSM route=* values that count as the city's metro. network_regex, when present, keeps only route relations whose network tag matches. Melbourne has no metro; its 'Metro Trains' suburban rail network is used and labelled as such.",
+  "cities": [
+    {
+      "id": "sao_paulo",
+      "country": "BR",
+      "names": {
+        "en": "São Paulo",
+        "pt-BR": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "de": "São Paulo",
+        "it": "San Paolo",
+        "ja": "サンパウロ",
+        "zh-CN": "圣保罗"
+      },
+      "bbox": [
+        -23.75,
+        -46.85,
+        -23.45,
+        -46.4
+      ],
+      "routes": [
+        "subway",
+        "monorail"
+      ]
+    },
+    {
+      "id": "rio_de_janeiro",
+      "country": "BR",
+      "names": {
+        "en": "Rio de Janeiro",
+        "pt-BR": "Rio de Janeiro",
+        "es": "Río de Janeiro",
+        "fr": "Rio de Janeiro",
+        "de": "Rio de Janeiro",
+        "it": "Rio de Janeiro",
+        "ja": "リオデジャネイロ",
+        "zh-CN": "里约热内卢"
+      },
+      "bbox": [
+        -23.05,
+        -43.55,
+        -22.8,
+        -43.15
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "santiago",
+      "country": "CL",
+      "names": {
+        "en": "Santiago",
+        "pt-BR": "Santiago",
+        "es": "Santiago",
+        "fr": "Santiago",
+        "de": "Santiago de Chile",
+        "it": "Santiago del Cile",
+        "ja": "サンティアゴ",
+        "zh-CN": "圣地亚哥"
+      },
+      "bbox": [
+        -33.65,
+        -70.82,
+        -33.35,
+        -70.5
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "buenos_aires",
+      "country": "AR",
+      "names": {
+        "en": "Buenos Aires",
+        "pt-BR": "Buenos Aires",
+        "es": "Buenos Aires",
+        "fr": "Buenos Aires",
+        "de": "Buenos Aires",
+        "it": "Buenos Aires",
+        "ja": "ブエノスアイレス",
+        "zh-CN": "布宜诺斯艾利斯"
+      },
+      "bbox": [
+        -34.7,
+        -58.55,
+        -34.53,
+        -58.33
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "mexico_city",
+      "country": "MX",
+      "names": {
+        "en": "Mexico City",
+        "pt-BR": "Cidade do México",
+        "es": "Ciudad de México",
+        "fr": "Mexico",
+        "de": "Mexiko-Stadt",
+        "it": "Città del Messico",
+        "ja": "メキシコシティ",
+        "zh-CN": "墨西哥城"
+      },
+      "bbox": [
+        19.25,
+        -99.3,
+        19.6,
+        -98.95
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "new_york",
+      "country": "US",
+      "names": {
+        "en": "New York",
+        "pt-BR": "Nova York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "de": "New York",
+        "it": "New York",
+        "ja": "ニューヨーク",
+        "zh-CN": "纽约"
+      },
+      "bbox": [
+        40.5,
+        -74.1,
+        40.92,
+        -73.7
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "washington_dc",
+      "country": "US",
+      "names": {
+        "en": "Washington, D.C.",
+        "pt-BR": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington",
+        "de": "Washington, D.C.",
+        "it": "Washington",
+        "ja": "ワシントンD.C.",
+        "zh-CN": "华盛顿哥伦比亚特区"
+      },
+      "bbox": [
+        38.75,
+        -77.35,
+        39.15,
+        -76.8
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "toronto",
+      "country": "CA",
+      "names": {
+        "en": "Toronto",
+        "pt-BR": "Toronto",
+        "es": "Toronto",
+        "fr": "Toronto",
+        "de": "Toronto",
+        "it": "Toronto",
+        "ja": "トロント",
+        "zh-CN": "多伦多"
+      },
+      "bbox": [
+        43.58,
+        -79.65,
+        43.85,
+        -79.15
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "london",
+      "country": "GB",
+      "names": {
+        "en": "London",
+        "pt-BR": "Londres",
+        "es": "Londres",
+        "fr": "Londres",
+        "de": "London",
+        "it": "Londra",
+        "ja": "ロンドン",
+        "zh-CN": "伦敦"
+      },
+      "bbox": [
+        51.4,
+        -0.65,
+        51.72,
+        0.3
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "paris",
+      "country": "FR",
+      "names": {
+        "en": "Paris",
+        "pt-BR": "Paris",
+        "es": "París",
+        "fr": "Paris",
+        "de": "Paris",
+        "it": "Parigi",
+        "ja": "パリ",
+        "zh-CN": "巴黎"
+      },
+      "bbox": [
+        48.75,
+        2.15,
+        48.97,
+        2.55
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "berlin",
+      "country": "DE",
+      "names": {
+        "en": "Berlin",
+        "pt-BR": "Berlim",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "de": "Berlin",
+        "it": "Berlino",
+        "ja": "ベルリン",
+        "zh-CN": "柏林"
+      },
+      "bbox": [
+        52.33,
+        13.08,
+        52.68,
+        13.76
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "madrid",
+      "country": "ES",
+      "names": {
+        "en": "Madrid",
+        "pt-BR": "Madri",
+        "es": "Madrid",
+        "fr": "Madrid",
+        "de": "Madrid",
+        "it": "Madrid",
+        "ja": "マドリード",
+        "zh-CN": "马德里"
+      },
+      "bbox": [
+        40.25,
+        -3.9,
+        40.6,
+        -3.45
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "barcelona",
+      "country": "ES",
+      "names": {
+        "en": "Barcelona",
+        "pt-BR": "Barcelona",
+        "es": "Barcelona",
+        "fr": "Barcelone",
+        "de": "Barcelona",
+        "it": "Barcellona",
+        "ja": "バルセロナ",
+        "zh-CN": "巴塞罗那"
+      },
+      "bbox": [
+        41.3,
+        2.0,
+        41.5,
+        2.3
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "rome",
+      "country": "IT",
+      "names": {
+        "en": "Rome",
+        "pt-BR": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "de": "Rom",
+        "it": "Roma",
+        "ja": "ローマ",
+        "zh-CN": "罗马"
+      },
+      "bbox": [
+        41.78,
+        12.4,
+        42.0,
+        12.65
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "lisbon",
+      "country": "PT",
+      "names": {
+        "en": "Lisbon",
+        "pt-BR": "Lisboa",
+        "es": "Lisboa",
+        "fr": "Lisbonne",
+        "de": "Lissabon",
+        "it": "Lisbona",
+        "ja": "リスボン",
+        "zh-CN": "里斯本"
+      },
+      "bbox": [
+        38.68,
+        -9.25,
+        38.82,
+        -9.08
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "country": "NL",
+      "names": {
+        "en": "Amsterdam",
+        "pt-BR": "Amsterdã",
+        "es": "Ámsterdam",
+        "fr": "Amsterdam",
+        "de": "Amsterdam",
+        "it": "Amsterdam",
+        "ja": "アムステルダム",
+        "zh-CN": "阿姆斯特丹"
+      },
+      "bbox": [
+        52.28,
+        4.75,
+        52.43,
+        5.02
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "moscow",
+      "country": "RU",
+      "names": {
+        "en": "Moscow",
+        "pt-BR": "Moscou",
+        "es": "Moscú",
+        "fr": "Moscou",
+        "de": "Moskau",
+        "it": "Mosca",
+        "ja": "モスクワ",
+        "zh-CN": "莫斯科"
+      },
+      "bbox": [
+        55.5,
+        37.3,
+        55.95,
+        37.9
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "country": "JP",
+      "names": {
+        "en": "Tokyo",
+        "pt-BR": "Tóquio",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "de": "Tokio",
+        "it": "Tokyo",
+        "ja": "東京",
+        "zh-CN": "东京"
+      },
+      "bbox": [
+        35.55,
+        139.55,
+        35.82,
+        139.95
+      ],
+      "routes": [
+        "subway"
+      ],
+      "network_regex": "^(東京メトロ|都営地下鉄)$",
+      "exclude_name_regex": [
+        "快特"
+      ]
+    },
+    {
+      "id": "seoul",
+      "country": "KR",
+      "names": {
+        "en": "Seoul",
+        "pt-BR": "Seul",
+        "es": "Seúl",
+        "fr": "Séoul",
+        "de": "Seoul",
+        "it": "Seul",
+        "ja": "ソウル",
+        "zh-CN": "首尔"
+      },
+      "bbox": [
+        37.4,
+        126.75,
+        37.7,
+        127.2
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "beijing",
+      "country": "CN",
+      "names": {
+        "en": "Beijing",
+        "pt-BR": "Pequim",
+        "es": "Pekín",
+        "fr": "Pékin",
+        "de": "Peking",
+        "it": "Pechino",
+        "ja": "北京",
+        "zh-CN": "北京"
+      },
+      "bbox": [
+        39.7,
+        116.1,
+        40.2,
+        116.7
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "country": "CN",
+      "names": {
+        "en": "Shanghai",
+        "pt-BR": "Xangai",
+        "es": "Shanghái",
+        "fr": "Shanghai",
+        "de": "Shanghai",
+        "it": "Shanghai",
+        "ja": "上海",
+        "zh-CN": "上海"
+      },
+      "bbox": [
+        30.9,
+        121.1,
+        31.45,
+        121.95
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "hong_kong",
+      "country": "HK",
+      "names": {
+        "en": "Hong Kong",
+        "pt-BR": "Hong Kong",
+        "es": "Hong Kong",
+        "fr": "Hong Kong",
+        "de": "Hongkong",
+        "it": "Hong Kong",
+        "ja": "香港",
+        "zh-CN": "香港"
+      },
+      "bbox": [
+        22.19,
+        113.82,
+        22.57,
+        114.32
+      ],
+      "routes": [
+        "subway"
+      ],
+      "network_regex": "MTR"
+    },
+    {
+      "id": "singapore",
+      "country": "SG",
+      "names": {
+        "en": "Singapore",
+        "pt-BR": "Singapura",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "de": "Singapur",
+        "it": "Singapore",
+        "ja": "シンガポール",
+        "zh-CN": "新加坡"
+      },
+      "bbox": [
+        1.2,
+        103.6,
+        1.48,
+        104.05
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "country": "TH",
+      "names": {
+        "en": "Bangkok",
+        "pt-BR": "Bangkok",
+        "es": "Bangkok",
+        "fr": "Bangkok",
+        "de": "Bangkok",
+        "it": "Bangkok",
+        "ja": "バンコク",
+        "zh-CN": "曼谷"
+      },
+      "bbox": [
+        13.55,
+        100.3,
+        14.05,
+        100.95
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "dubai",
+      "country": "AE",
+      "names": {
+        "en": "Dubai",
+        "pt-BR": "Dubai",
+        "es": "Dubái",
+        "fr": "Dubaï",
+        "de": "Dubai",
+        "it": "Dubai",
+        "ja": "ドバイ",
+        "zh-CN": "迪拜"
+      },
+      "bbox": [
+        24.85,
+        54.9,
+        25.35,
+        55.55
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "sydney",
+      "country": "AU",
+      "names": {
+        "en": "Sydney",
+        "pt-BR": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "de": "Sydney",
+        "it": "Sydney",
+        "ja": "シドニー",
+        "zh-CN": "悉尼"
+      },
+      "bbox": [
+        -34.1,
+        150.7,
+        -33.6,
+        151.35
+      ],
+      "routes": [
+        "subway"
+      ]
+    },
+    {
+      "id": "melbourne",
+      "country": "AU",
+      "names": {
+        "en": "Melbourne",
+        "pt-BR": "Melbourne",
+        "es": "Melbourne",
+        "fr": "Melbourne",
+        "de": "Melbourne",
+        "it": "Melbourne",
+        "ja": "メルボルン",
+        "zh-CN": "墨尔本"
+      },
+      "bbox": [
+        -38.4,
+        144.5,
+        -37.5,
+        145.5
+      ],
+      "routes": [
+        "train"
+      ],
+      "network_regex": "^PTV - Metropolitan Trains$"
+    }
+  ]
+}

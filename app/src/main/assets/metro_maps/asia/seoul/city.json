@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "seoul",
+  "names": {
+    "en": "Seoul",
+    "pt-BR": "Seul",
+    "es": "Seúl",
+    "fr": "Séoul",
+    "de": "Seoul",
+    "it": "Seul",
+    "ja": "ソウル",
+    "zh-CN": "首尔"
+  },
+  "country": "KR",
+  "continent": "asia",
+  "systems": [
+    "수도권 전철"
+  ],
+  "operators": [
+    "한국철도공사",
+    "서울교통공사",
+    "한국철도공사;서울교통공사",
+    "서울교통공사;한국철도공사",
+    "인천교통공사;서울교통공사",
+    "서울시메트로9호선;서울교통공사",
+    "서울시메트로9호선",
+    "서울교통공사;인천교통공사"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 9,
+  "stationCount": 407,
+  "interchangeCount": 54,
+  "bounds": [
+    36.76832,
+    126.61702,
+    38.10046,
+    127.2237
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:33:30Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

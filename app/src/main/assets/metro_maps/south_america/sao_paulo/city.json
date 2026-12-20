@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sao_paulo",
+  "names": {
+    "en": "São Paulo",
+    "pt-BR": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo",
+    "de": "São Paulo",
+    "it": "San Paolo",
+    "ja": "サンパウロ",
+    "zh-CN": "圣保罗"
+  },
+  "country": "BR",
+  "continent": "south_america",
+  "systems": [
+    "Metrô de São Paulo"
+  ],
+  "operators": [
+    "Companhia do Metropolitano de São Paulo",
+    "ViaMobilidade Linhas 5 e 17",
+    "ViaQuatro"
+  ],
+  "modes": [
+    "subway",
+    "monorail"
+  ],
+  "lineCount": 8,
+  "stationCount": 98,
+  "interchangeCount": 11,
+  "bounds": [
+    -23.65965,
+    -46.76835,
+    -23.48005,
+    -46.46859
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T02:13:01Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

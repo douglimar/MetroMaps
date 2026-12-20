@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "beijing",
+  "names": {
+    "en": "Beijing",
+    "pt-BR": "Pequim",
+    "es": "Pekín",
+    "fr": "Pékin",
+    "de": "Peking",
+    "it": "Pechino",
+    "ja": "北京",
+    "zh-CN": "北京"
+  },
+  "country": "CN",
+  "continent": "asia",
+  "systems": [
+    "北京地铁"
+  ],
+  "operators": [
+    "北京市地铁运营有限公司",
+    "北京京港地铁有限公司",
+    "北京地铁运营二分有限公司",
+    "北京京城地铁有限公司",
+    "Beijing Metro Operation Administration (BJMOA) Corp., Ltd.",
+    "北京市轨道交通运营管理有限公司",
+    "北京市地铁运营有限公司运营四分公司",
+    "北京市地铁运营二分有限公司",
+    "北京地铁运营一分有限公司",
+    "北京市地铁运营一分有限公司"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 27,
+  "stationCount": 401,
+  "interchangeCount": 129,
+  "bounds": [
+    39.51249,
+    115.96455,
+    40.24335,
+    116.7525
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:35:22Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

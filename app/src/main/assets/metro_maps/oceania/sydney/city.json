@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "sydney",
+  "names": {
+    "en": "Sydney",
+    "pt-BR": "Sydney",
+    "es": "Sídney",
+    "fr": "Sydney",
+    "de": "Sydney",
+    "it": "Sydney",
+    "ja": "シドニー",
+    "zh-CN": "悉尼"
+  },
+  "country": "AU",
+  "continent": "oceania",
+  "systems": [
+    "Sydney Metro"
+  ],
+  "operators": [
+    "Metro Trains Sydney"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 1,
+  "stationCount": 31,
+  "interchangeCount": 0,
+  "bounds": [
+    -33.92546,
+    150.90498,
+    -33.68896,
+    151.21084
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:59:56Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

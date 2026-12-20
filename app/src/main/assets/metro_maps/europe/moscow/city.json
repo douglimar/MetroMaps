@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "moscow",
+  "names": {
+    "en": "Moscow",
+    "pt-BR": "Moscou",
+    "es": "Moscú",
+    "fr": "Moscou",
+    "de": "Moskau",
+    "it": "Mosca",
+    "ja": "モスクワ",
+    "zh-CN": "莫斯科"
+  },
+  "country": "RU",
+  "continent": "europe",
+  "systems": [
+    "Московский метрополитен"
+  ],
+  "operators": [
+    "ГУП «Московский метрополитен»"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 16,
+  "stationCount": 242,
+  "interchangeCount": 78,
+  "bounds": [
+    55.53792,
+    37.2839,
+    55.92588,
+    37.93124
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:50:51Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

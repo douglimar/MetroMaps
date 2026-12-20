@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "berlin",
+  "names": {
+    "en": "Berlin",
+    "pt-BR": "Berlim",
+    "es": "Berlín",
+    "fr": "Berlin",
+    "de": "Berlin",
+    "it": "Berlino",
+    "ja": "ベルリン",
+    "zh-CN": "柏林"
+  },
+  "country": "DE",
+  "continent": "europe",
+  "systems": [
+    "Verkehrsverbund Berlin-Brandenburg"
+  ],
+  "operators": [
+    "Berliner Verkehrsbetriebe"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 9,
+  "stationCount": 170,
+  "interchangeCount": 25,
+  "bounds": [
+    52.41657,
+    13.19978,
+    52.59567,
+    13.63362
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:17:29Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

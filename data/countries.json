@@ -1,0 +1,36 @@
+{
+  "_comment": "Country and region names used by the catalog. Codes are ISO 3166-1 alpha-2. Flags are rendered from the code as Unicode regional indicators, so no flag images are bundled.",
+  "languages": ["en", "pt-BR", "es", "fr", "de", "it", "ja", "zh-CN"],
+  "continents": {
+    "africa":        {"en": "Africa", "pt-BR": "África", "es": "África", "fr": "Afrique", "de": "Afrika", "it": "Africa", "ja": "アフリカ", "zh-CN": "非洲"},
+    "asia":          {"en": "Asia", "pt-BR": "Ásia", "es": "Asia", "fr": "Asie", "de": "Asien", "it": "Asia", "ja": "アジア", "zh-CN": "亚洲"},
+    "europe":        {"en": "Europe", "pt-BR": "Europa", "es": "Europa", "fr": "Europe", "de": "Europa", "it": "Europa", "ja": "ヨーロッパ", "zh-CN": "欧洲"},
+    "north_america": {"en": "North America", "pt-BR": "América do Norte", "es": "América del Norte", "fr": "Amérique du Nord", "de": "Nordamerika", "it": "Nord America", "ja": "北アメリカ", "zh-CN": "北美洲"},
+    "south_america": {"en": "South America", "pt-BR": "América do Sul", "es": "América del Sur", "fr": "Amérique du Sud", "de": "Südamerika", "it": "Sud America", "ja": "南アメリカ", "zh-CN": "南美洲"},
+    "oceania":       {"en": "Oceania", "pt-BR": "Oceania", "es": "Oceanía", "fr": "Océanie", "de": "Ozeanien", "it": "Oceania", "ja": "オセアニア", "zh-CN": "大洋洲"}
+  },
+  "countries": {
+    "AE": {"continent": "asia", "names": {"en": "United Arab Emirates", "pt-BR": "Emirados Árabes Unidos", "es": "Emiratos Árabes Unidos", "fr": "Émirats arabes unis", "de": "Vereinigte Arabische Emirate", "it": "Emirati Arabi Uniti", "ja": "アラブ首長国連邦", "zh-CN": "阿联酋"}},
+    "AR": {"continent": "south_america", "names": {"en": "Argentina", "pt-BR": "Argentina", "es": "Argentina", "fr": "Argentine", "de": "Argentinien", "it": "Argentina", "ja": "アルゼンチン", "zh-CN": "阿根廷"}},
+    "AU": {"continent": "oceania", "names": {"en": "Australia", "pt-BR": "Austrália", "es": "Australia", "fr": "Australie", "de": "Australien", "it": "Australia", "ja": "オーストラリア", "zh-CN": "澳大利亚"}},
+    "BR": {"continent": "south_america", "names": {"en": "Brazil", "pt-BR": "Brasil", "es": "Brasil", "fr": "Brésil", "de": "Brasilien", "it": "Brasile", "ja": "ブラジル", "zh-CN": "巴西"}},
+    "CA": {"continent": "north_america", "names": {"en": "Canada", "pt-BR": "Canadá", "es": "Canadá", "fr": "Canada", "de": "Kanada", "it": "Canada", "ja": "カナダ", "zh-CN": "加拿大"}},
+    "CL": {"continent": "south_america", "names": {"en": "Chile", "pt-BR": "Chile", "es": "Chile", "fr": "Chili", "de": "Chile", "it": "Cile", "ja": "チリ", "zh-CN": "智利"}},
+    "CN": {"continent": "asia", "names": {"en": "China", "pt-BR": "China", "es": "China", "fr": "Chine", "de": "China", "it": "Cina", "ja": "中国", "zh-CN": "中国"}},
+    "DE": {"continent": "europe", "names": {"en": "Germany", "pt-BR": "Alemanha", "es": "Alemania", "fr": "Allemagne", "de": "Deutschland", "it": "Germania", "ja": "ドイツ", "zh-CN": "德国"}},
+    "ES": {"continent": "europe", "names": {"en": "Spain", "pt-BR": "Espanha", "es": "España", "fr": "Espagne", "de": "Spanien", "it": "Spagna", "ja": "スペイン", "zh-CN": "西班牙"}},
+    "FR": {"continent": "europe", "names": {"en": "France", "pt-BR": "França", "es": "Francia", "fr": "France", "de": "Frankreich", "it": "Francia", "ja": "フランス", "zh-CN": "法国"}},
+    "GB": {"continent": "europe", "names": {"en": "United Kingdom", "pt-BR": "Reino Unido", "es": "Reino Unido", "fr": "Royaume-Uni", "de": "Vereinigtes Königreich", "it": "Regno Unito", "ja": "イギリス", "zh-CN": "英国"}},
+    "HK": {"continent": "asia", "names": {"en": "Hong Kong", "pt-BR": "Hong Kong", "es": "Hong Kong", "fr": "Hong Kong", "de": "Hongkong", "it": "Hong Kong", "ja": "香港", "zh-CN": "香港"}},
+    "IT": {"continent": "europe", "names": {"en": "Italy", "pt-BR": "Itália", "es": "Italia", "fr": "Italie", "de": "Italien", "it": "Italia", "ja": "イタリア", "zh-CN": "意大利"}},
+    "JP": {"continent": "asia", "names": {"en": "Japan", "pt-BR": "Japão", "es": "Japón", "fr": "Japon", "de": "Japan", "it": "Giappone", "ja": "日本", "zh-CN": "日本"}},
+    "KR": {"continent": "asia", "names": {"en": "South Korea", "pt-BR": "Coreia do Sul", "es": "Corea del Sur", "fr": "Corée du Sud", "de": "Südkorea", "it": "Corea del Sud", "ja": "韓国", "zh-CN": "韩国"}},
+    "MX": {"continent": "north_america", "names": {"en": "Mexico", "pt-BR": "México", "es": "México", "fr": "Mexique", "de": "Mexiko", "it": "Messico", "ja": "メキシコ", "zh-CN": "墨西哥"}},
+    "NL": {"continent": "europe", "names": {"en": "Netherlands", "pt-BR": "Países Baixos", "es": "Países Bajos", "fr": "Pays-Bas", "de": "Niederlande", "it": "Paesi Bassi", "ja": "オランダ", "zh-CN": "荷兰"}},
+    "PT": {"continent": "europe", "names": {"en": "Portugal", "pt-BR": "Portugal", "es": "Portugal", "fr": "Portugal", "de": "Portugal", "it": "Portogallo", "ja": "ポルトガル", "zh-CN": "葡萄牙"}},
+    "RU": {"continent": "europe", "names": {"en": "Russia", "pt-BR": "Rússia", "es": "Rusia", "fr": "Russie", "de": "Russland", "it": "Russia", "ja": "ロシア", "zh-CN": "俄罗斯"}},
+    "SG": {"continent": "asia", "names": {"en": "Singapore", "pt-BR": "Singapura", "es": "Singapur", "fr": "Singapour", "de": "Singapur", "it": "Singapore", "ja": "シンガポール", "zh-CN": "新加坡"}},
+    "TH": {"continent": "asia", "names": {"en": "Thailand", "pt-BR": "Tailândia", "es": "Tailandia", "fr": "Thaïlande", "de": "Thailand", "it": "Thailandia", "ja": "タイ", "zh-CN": "泰国"}},
+    "US": {"continent": "north_america", "names": {"en": "United States", "pt-BR": "Estados Unidos", "es": "Estados Unidos", "fr": "États-Unis", "de": "Vereinigte Staaten", "it": "Stati Uniti", "ja": "アメリカ合衆国", "zh-CN": "美国"}}
+  }
+}

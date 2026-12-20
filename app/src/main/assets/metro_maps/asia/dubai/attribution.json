@@ -1,0 +1,29 @@
+{
+  "datasets": [
+    {
+      "content": "lines, stations, geometry",
+      "source": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org",
+      "author": "OpenStreetMap contributors",
+      "license": {
+        "name": "Open Database License (ODbL) 1.0",
+        "spdx": "ODbL-1.0",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "attributionUrl": "https://www.openstreetmap.org/copyright",
+      "retrievedAt": "2026-12-20T04:58:25Z",
+      "osmTimestamp": "2026-12-20T04:57:11Z",
+      "osmObjects": [
+        "relation/12820284",
+        "relation/12820285",
+        "relation/2767663",
+        "relation/420297",
+        "relation/7734260",
+        "relation/7734261",
+        "relation/7734262",
+        "relation/7734263"
+      ]
+    }
+  ]
+}

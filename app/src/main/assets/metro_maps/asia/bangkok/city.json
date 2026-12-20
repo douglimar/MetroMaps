@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "bangkok",
+  "names": {
+    "en": "Bangkok",
+    "pt-BR": "Bangkok",
+    "es": "Bangkok",
+    "fr": "Bangkok",
+    "de": "Bangkok",
+    "it": "Bangkok",
+    "ja": "バンコク",
+    "zh-CN": "曼谷"
+  },
+  "country": "TH",
+  "continent": "asia",
+  "systems": [
+    "รถไฟฟ้าบีทีเอส",
+    "Metropolitan Rapid Transit"
+  ],
+  "operators": [
+    "ระบบขนส่งมวลชนกรุงเทพ",
+    "Bangkok Expressway and Metro Public Company Limited"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 4,
+  "stationCount": 109,
+  "interchangeCount": 9,
+  "bounds": [
+    13.55791,
+    100.40803,
+    13.93251,
+    100.64721
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:52:58Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

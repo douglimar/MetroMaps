@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">ホーム</string>
+    <string name="nav_explore">探す</string>
+    <string name="nav_favorites">お気に入り</string>
+    <string name="nav_settings">設定</string>
+    <string name="home_search_hint">都市・路線・駅を検索</string>
+    <string name="home_recent_title">最近見た都市</string>
+    <string name="catalog_empty_title">利用できる都市はまだありません</string>
+    <string name="catalog_empty_message">ライセンスの確認が済んだ路線図から追加されます。</string>
+    <string name="explore_filter_all">すべて</string>
+    <string name="continent_africa">アフリカ</string>
+    <string name="continent_asia">アジア</string>
+    <string name="continent_europe">ヨーロッパ</string>
+    <string name="continent_north_america">北アメリカ</string>
+    <string name="continent_south_america">南アメリカ</string>
+    <string name="continent_oceania">オセアニア</string>
+    <string name="favorites_empty_title">お気に入りはまだありません</string>
+    <string name="favorites_empty_message">都市の星をタップするとここに保存されます。</string>
+    <string name="settings_language">言語</string>
+    <string name="settings_language_system">システムのデフォルト</string>
+    <string name="settings_about">このアプリについて</string>
+    <string name="settings_version">バージョン %1$s</string>
+    <string name="settings_offline_note">すべての路線図はインターネット接続なしで使えます。</string>
+    <string name="home_cities_title">都市</string>
+    <string name="home_view_list">リスト表示</string>
+    <string name="home_view_cards">カード表示</string>
+    <string name="search_results_cities">都市</string>
+    <string name="search_results_lines">路線</string>
+    <string name="search_results_stations">駅</string>
+    <string name="search_no_results">「%1$s」に一致する結果はありません</string>
+    <string name="search_clear">検索をクリア</string>
+    <string name="favorite_add">お気に入りに追加</string>
+    <string name="favorite_remove">お気に入りから削除</string>
+    <string name="city_view_map">地図を見る</string>
+    <string name="city_share">共有</string>
+    <string name="city_systems">交通システム</string>
+    <string name="city_operators">運営事業者</string>
+    <string name="city_data_version">データ更新日 %1$s</string>
+    <string name="city_sources">出典とライセンス</string>
+    <string name="city_license">ライセンス: %1$s</string>
+    <string name="city_lines_title">路線</string>
+    <string name="city_not_found">この都市はカタログにありません。</string>
+    <string name="line_stations_title">駅</string>
+    <string name="line_interchange">乗換駅</string>
+    <string name="line_branch">支線 %1$d</string>
+    <string name="line_show_on_map">路線を地図で表示</string>
+    <string name="viewer_search_station">駅を探す</string>
+    <string name="viewer_fit">画面に合わせる</string>
+    <string name="viewer_fullscreen">全画面</string>
+    <string name="viewer_exit_fullscreen">全画面を終了</string>
+    <string name="viewer_all_lines">すべての路線</string>
+    <string name="viewer_map_description">%1$sの地下鉄路線図</string>
+    <string name="viewer_error">ファイルがないか破損しているため、この地図を開けません。</string>
+    <string name="viewer_attribution">© OpenStreetMap 貢献者</string>
+    <string name="back">戻る</string>
+    <string name="catalog_loading">地図を準備しています…</string>
+    <string name="catalog_failed">同梱の地図を読み込めませんでした。アプリを再インストールしてください。</string>
+    <string name="explore_countries">国・地域</string>
+    <string name="share_chooser">都市を共有</string>
+    <string name="share_text">%1$s、%2$s\n%3$s\n路線: %4$d · 駅: %5$d\n地図データ © OpenStreetMap 貢献者 (ODbL)</string>
+    <string name="settings_data_sources">データの出典</string>
+    <string name="settings_osm_attribution">路線・駅・地理的地図: © OpenStreetMap 貢献者、Open Database License (ODbL 1.0) で提供。</string>
+    <plurals name="city_line_count">
+        <item quantity="other">%d 路線</item>
+    </plurals>
+    <plurals name="city_station_count">
+        <item quantity="other">%d 駅</item>
+    </plurals>
+    <plurals name="city_interchange_count">
+        <item quantity="other">乗換駅 %d</item>
+    </plurals>
+    <plurals name="catalog_rejected">
+        <item quantity="other">整合性チェックに失敗したため、%d 都市を除外しました。</item>
+    </plurals>
+    <string name="viewer_transfers">徒歩で乗り換え：%1$s</string>
+</resources>

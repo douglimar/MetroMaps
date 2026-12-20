@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="home_search_hint">Buscar ciudades, líneas y estaciones</string>
+    <string name="home_recent_title">Vistos recientemente</string>
+    <string name="catalog_empty_title">Aún no hay ciudades disponibles</string>
+    <string name="catalog_empty_message">Los mapas se añaden cuando se verifican sus licencias.</string>
+    <string name="explore_filter_all">Todos</string>
+    <string name="continent_africa">África</string>
+    <string name="continent_asia">Asia</string>
+    <string name="continent_europe">Europa</string>
+    <string name="continent_north_america">América del Norte</string>
+    <string name="continent_south_america">América del Sur</string>
+    <string name="continent_oceania">Oceanía</string>
+    <string name="favorites_empty_title">Aún no hay favoritos</string>
+    <string name="favorites_empty_message">Toca la estrella de una ciudad para guardarla aquí.</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_system">Predeterminado del sistema</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_version">Versión %1$s</string>
+    <string name="settings_offline_note">Todos los mapas funcionan sin conexión a internet.</string>
+    <string name="home_cities_title">Ciudades</string>
+    <string name="home_view_list">Ver como lista</string>
+    <string name="home_view_cards">Ver como tarjetas</string>
+    <string name="search_results_cities">Ciudades</string>
+    <string name="search_results_lines">Líneas</string>
+    <string name="search_results_stations">Estaciones</string>
+    <string name="search_no_results">Sin resultados para «%1$s»</string>
+    <string name="search_clear">Borrar búsqueda</string>
+    <string name="favorite_add">Añadir a favoritos</string>
+    <string name="favorite_remove">Quitar de favoritos</string>
+    <string name="city_view_map">Ver mapa</string>
+    <string name="city_share">Compartir</string>
+    <string name="city_systems">Sistema de transporte</string>
+    <string name="city_operators">Operadores</string>
+    <string name="city_data_version">Datos actualizados el %1$s</string>
+    <string name="city_sources">Fuentes y licencia</string>
+    <string name="city_license">Licencia: %1$s</string>
+    <string name="city_lines_title">Líneas</string>
+    <string name="city_not_found">Esta ciudad no está en el catálogo.</string>
+    <string name="line_stations_title">Estaciones</string>
+    <string name="line_interchange">Correspondencia</string>
+    <string name="line_branch">Ramal %1$d</string>
+    <string name="line_show_on_map">Ver línea en el mapa</string>
+    <string name="viewer_search_station">Buscar estación</string>
+    <string name="viewer_fit">Ajustar a la pantalla</string>
+    <string name="viewer_fullscreen">Pantalla completa</string>
+    <string name="viewer_exit_fullscreen">Salir de pantalla completa</string>
+    <string name="viewer_all_lines">Todas las líneas</string>
+    <string name="viewer_map_description">Mapa del metro de %1$s</string>
+    <string name="viewer_error">No se pudo abrir este mapa porque su archivo falta o está dañado.</string>
+    <string name="viewer_attribution">© Colaboradores de OpenStreetMap</string>
+    <string name="back">Atrás</string>
+    <string name="catalog_loading">Preparando los mapas…</string>
+    <string name="catalog_failed">No se pudieron leer los mapas incluidos. Reinstala la app para restaurarlos.</string>
+    <string name="explore_countries">Países</string>
+    <string name="share_chooser">Compartir ciudad</string>
+    <string name="share_text">%1$s, %2$s\n%3$s\nLíneas: %4$d · Estaciones: %5$d\nDatos del mapa © Colaboradores de OpenStreetMap (ODbL)</string>
+    <string name="settings_data_sources">Fuentes de datos</string>
+    <string name="settings_osm_attribution">Líneas, estaciones y mapas geográficos: © Colaboradores de OpenStreetMap, disponibles bajo la Open Database License (ODbL 1.0).</string>
+    <plurals name="city_line_count">
+        <item quantity="one">%d línea</item>
+        <item quantity="other">%d líneas</item>
+        <item quantity="many">%d líneas</item>
+    </plurals>
+    <plurals name="city_station_count">
+        <item quantity="one">%d estación</item>
+        <item quantity="other">%d estaciones</item>
+        <item quantity="many">%d estaciones</item>
+    </plurals>
+    <plurals name="city_interchange_count">
+        <item quantity="one">%d correspondencia</item>
+        <item quantity="other">%d correspondencias</item>
+        <item quantity="many">%d correspondencias</item>
+    </plurals>
+    <plurals name="catalog_rejected">
+        <item quantity="one">Se omitió %d ciudad porque sus archivos no superaron la verificación de integridad.</item>
+        <item quantity="other">Se omitieron %d ciudades porque sus archivos no superaron la verificación de integridad.</item>
+        <item quantity="many">Se omitieron %d ciudades porque sus archivos no superaron la verificación de integridad.</item>
+    </plurals>
+    <string name="viewer_transfers">Transbordo a pie a %1$s</string>
+</resources>

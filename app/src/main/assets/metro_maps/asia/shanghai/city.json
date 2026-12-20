@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "shanghai",
+  "names": {
+    "en": "Shanghai",
+    "pt-BR": "Xangai",
+    "es": "Shanghái",
+    "fr": "Shanghai",
+    "de": "Shanghai",
+    "it": "Shanghai",
+    "ja": "上海",
+    "zh-CN": "上海"
+  },
+  "country": "CN",
+  "continent": "asia",
+  "systems": [
+    "上海地铁",
+    "苏州轨道交通"
+  ],
+  "operators": [
+    "上海地铁第一运营有限公司",
+    "上海地铁第二运营有限公司",
+    "上海地铁第三运营有限公司",
+    "上海地铁第四运营有限公司",
+    "上海磁浮交通发展有限公司",
+    "上海磁悬浮交通发展有限公司"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 19,
+  "stationCount": 461,
+  "interchangeCount": 87,
+  "bounds": [
+    30.90884,
+    120.57094,
+    31.41092,
+    121.9263
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:38:41Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

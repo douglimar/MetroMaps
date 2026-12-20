@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Favorites and preferences may be backed up; the bundled catalog is rebuilt from the
+     app package and needs no backup. Rules are refined when the database lands (E2). -->
+<data-extraction-rules>
+    <cloud-backup />
+    <device-transfer />
+</data-extraction-rules>

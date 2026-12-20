@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tokyo",
+  "names": {
+    "en": "Tokyo",
+    "pt-BR": "Tóquio",
+    "es": "Tokio",
+    "fr": "Tokyo",
+    "de": "Tokio",
+    "it": "Tokyo",
+    "ja": "東京",
+    "zh-CN": "东京"
+  },
+  "country": "JP",
+  "continent": "asia",
+  "systems": [
+    "東京メトロ",
+    "都営地下鉄"
+  ],
+  "operators": [
+    "東京地下鉄",
+    "東京都交通局",
+    "Tokyo Metro",
+    "東京メトロ"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 13,
+  "stationCount": 220,
+  "interchangeCount": 76,
+  "bounds": [
+    35.58498,
+    139.61285,
+    35.79218,
+    139.95889
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:28:35Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

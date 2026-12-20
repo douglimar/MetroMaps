@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "singapore",
+  "names": {
+    "en": "Singapore",
+    "pt-BR": "Singapura",
+    "es": "Singapur",
+    "fr": "Singapour",
+    "de": "Singapur",
+    "it": "Singapore",
+    "ja": "シンガポール",
+    "zh-CN": "新加坡"
+  },
+  "country": "SG",
+  "continent": "asia",
+  "systems": [
+    "Mass Rapid Transit",
+    "Singapore Rail"
+  ],
+  "operators": [
+    "SMRT Trains",
+    "SBS Transit",
+    "SMRT"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 7,
+  "stationCount": 168,
+  "interchangeCount": 28,
+  "bounds": [
+    1.26499,
+    103.6352,
+    1.44956,
+    103.98971
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:43:42Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

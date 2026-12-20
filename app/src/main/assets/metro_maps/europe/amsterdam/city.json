@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "amsterdam",
+  "names": {
+    "en": "Amsterdam",
+    "pt-BR": "Amsterdã",
+    "es": "Ámsterdam",
+    "fr": "Amsterdam",
+    "de": "Amsterdam",
+    "it": "Amsterdam",
+    "ja": "アムステルダム",
+    "zh-CN": "阿姆斯特丹"
+  },
+  "country": "NL",
+  "continent": "europe",
+  "systems": [
+    "Stadsvervoer Amsterdam"
+  ],
+  "operators": [
+    "GVB"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 5,
+  "stationCount": 39,
+  "interchangeCount": 27,
+  "bounds": [
+    52.2943,
+    4.83386,
+    52.40216,
+    4.9893
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:43:49Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}
