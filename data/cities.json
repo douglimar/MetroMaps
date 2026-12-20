@@ -414,6 +414,10 @@
       ],
       "routes": [
         "subway"
+      ],
+      "network_regex": "^(東京メトロ|都営地下鉄)$",
+      "exclude_name_regex": [
+        "快特"
       ]
     },
     {
@@ -506,7 +510,8 @@
       ],
       "routes": [
         "subway"
-      ]
+      ],
+      "network_regex": "MTR"
     },
     {
       "id": "singapore",
@@ -622,7 +627,7 @@
       "routes": [
         "train"
       ],
-      "network_regex": "^Metro Trains"
+      "network_regex": "^PTV - Metropolitan Trains$"
     }
   ]
 }

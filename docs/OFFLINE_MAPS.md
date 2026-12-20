@@ -59,11 +59,12 @@ simplifies track geometry (Douglas-Peucker, 8 m) and writes the asset files, the
 manifest and `data/sources_registry.json`.
 
 To add a city: add an entry to `data/cities.json` (id, country, names in 8 languages,
-bounding box, OSM route types and optional network filter), run the script for that
+bounding box, OSM route types, optional `network_regex` and `exclude_name_regex`), run the script for that
 city, review the result, bump `versionCode` and ship. Check the city's line and station
 counts against the operator's published network before release.
 
 ## Size
 
-About 20–60 kB per city before compression. The full catalog is under 3 MB, so Play
+27 cities take 3.9 MB of JSON (from 32 kB for Lisbon to about 500 kB for New York or
+Beijing). Compressed in the APK they add about 0.8 MB: the release APK is 2.8 MB. Play
 Asset Delivery is not needed. If it ever is, only `install-time` packs may be used.

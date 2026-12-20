@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "madrid",
+  "names": {
+    "en": "Madrid",
+    "pt-BR": "Madri",
+    "es": "Madrid",
+    "fr": "Madrid",
+    "de": "Madrid",
+    "it": "Madrid",
+    "ja": "マドリード",
+    "zh-CN": "马德里"
+  },
+  "country": "ES",
+  "continent": "europe",
+  "systems": [
+    "Metro de Madrid"
+  ],
+  "operators": [
+    "Metro de Madrid"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 13,
+  "stationCount": 242,
+  "interchangeCount": 41,
+  "bounds": [
+    40.30365,
+    -3.8193,
+    40.55987,
+    -3.44747
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:27:34Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

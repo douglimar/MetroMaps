@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "london",
+  "names": {
+    "en": "London",
+    "pt-BR": "Londres",
+    "es": "Londres",
+    "fr": "Londres",
+    "de": "London",
+    "it": "Londra",
+    "ja": "ロンドン",
+    "zh-CN": "伦敦"
+  },
+  "country": "GB",
+  "continent": "europe",
+  "systems": [
+    "London Underground"
+  ],
+  "operators": [
+    "Transport for London"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 11,
+  "stationCount": 269,
+  "interchangeCount": 79,
+  "bounds": [
+    51.40239,
+    -0.61122,
+    51.7054,
+    0.2518
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T05:31:50Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

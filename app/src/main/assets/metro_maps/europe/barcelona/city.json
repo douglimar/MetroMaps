@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "barcelona",
+  "names": {
+    "en": "Barcelona",
+    "pt-BR": "Barcelona",
+    "es": "Barcelona",
+    "fr": "Barcelone",
+    "de": "Barcelona",
+    "it": "Barcellona",
+    "ja": "バルセロナ",
+    "zh-CN": "巴塞罗那"
+  },
+  "country": "ES",
+  "continent": "europe",
+  "systems": [
+    "Metro de Barcelona"
+  ],
+  "operators": [
+    "Transports Metropolitans de Barcelona",
+    "Ferrocarrils de la Generalitat de Catalunya"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 14,
+  "stationCount": 160,
+  "interchangeCount": 36,
+  "bounds": [
+    41.28756,
+    2.03522,
+    41.46233,
+    2.24425
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:37:39Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

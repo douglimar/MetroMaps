@@ -1,0 +1,63 @@
+{
+  "datasets": [
+    {
+      "content": "lines, stations, geometry",
+      "source": "OpenStreetMap",
+      "sourceUrl": "https://www.openstreetmap.org",
+      "author": "OpenStreetMap contributors",
+      "license": {
+        "name": "Open Database License (ODbL) 1.0",
+        "spdx": "ODbL-1.0",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "attributionUrl": "https://www.openstreetmap.org/copyright",
+      "retrievedAt": "2026-12-20T03:39:28Z",
+      "osmTimestamp": "2026-12-20T03:37:39Z",
+      "osmObjects": [
+        "relation/195705",
+        "relation/195706",
+        "relation/195707",
+        "relation/195711",
+        "relation/195712",
+        "relation/195713",
+        "relation/197475",
+        "relation/197476",
+        "relation/197493",
+        "relation/2063280",
+        "relation/2063281",
+        "relation/4671268",
+        "relation/4671269",
+        "relation/4671320",
+        "relation/4671321",
+        "relation/4673505",
+        "relation/4673506",
+        "relation/4673507",
+        "relation/4673508",
+        "relation/4673509",
+        "relation/4673510",
+        "relation/4673512",
+        "relation/4673513",
+        "relation/4673514",
+        "relation/4673515",
+        "relation/4673516",
+        "relation/4673517",
+        "relation/4673518",
+        "relation/4673519",
+        "relation/4673520",
+        "relation/4673521",
+        "relation/4673522",
+        "relation/5402007",
+        "relation/5972745",
+        "relation/5972746",
+        "relation/5972747",
+        "relation/6699914",
+        "relation/6699915",
+        "relation/6699916",
+        "relation/8663603",
+        "relation/8663604",
+        "relation/8663605"
+      ]
+    }
+  ]
+}

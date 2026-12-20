@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "dubai",
+  "names": {
+    "en": "Dubai",
+    "pt-BR": "Dubai",
+    "es": "Dubái",
+    "fr": "Dubaï",
+    "de": "Dubai",
+    "it": "Dubai",
+    "ja": "ドバイ",
+    "zh-CN": "迪拜"
+  },
+  "country": "AE",
+  "continent": "asia",
+  "systems": [
+    "Dubai Metro"
+  ],
+  "operators": [
+    "Dubai Roads & Transport Authority"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 2,
+  "stationCount": 52,
+  "interchangeCount": 2,
+  "bounds": [
+    24.96346,
+    55.09083,
+    25.28007,
+    55.40162
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:57:11Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

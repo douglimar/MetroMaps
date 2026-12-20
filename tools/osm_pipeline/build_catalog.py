@@ -68,32 +68,40 @@ COPYRIGHT_URL = "https://www.openstreetmap.org/copyright"
 
 # ---------------------------------------------------------------------------- download
 
-def overpass_query(city: dict) -> str:
+def _route_set(city: dict) -> str:
     s, w, n, e = city["bbox"]
     routes = "|".join(re.escape(r) for r in city["routes"])
-    network = ""
-    if city.get("network_regex"):
-        network = f'["network"~"{city["network_regex"]}"]'
+    network = f'["network"~"{city["network_regex"]}"]' if city.get("network_regex") else ""
+    return f'rel["route"~"^({routes})$"]{network}({s},{w},{n},{e})->.r;'
+
+
+# Small timeout and maxsize values get a slot sooner on the busy public server, so each
+# city is fetched in two lighter queries instead of one heavy "out geom".
+HEADER = "[out:json][timeout:180][maxsize:268435456];"
+
+
+def overpass_query(city: dict) -> str:
+    """Route relations, their stop nodes, platform names and route masters (no geometry)."""
     return (
-        "[out:json][timeout:300];"
-        f'rel["route"~"^({routes})$"]{network}({s},{w},{n},{e})->.r;'
-        ".r out geom;"
+        HEADER + _route_set(city)
+        + ".r out body;"
         "node(r.r)->.n;.n out body;"
         "way(r.r:\"platform\")->.p;.p out tags center;"
         'rel(br.r)["type"="route_master"];out body;'
     )
 
 
+def geometry_query(city: dict) -> str:
+    """Geometry of every way used by the routes."""
+    return HEADER + _route_set(city) + "way(r.r);out geom qt;"
+
+
 def stop_area_query(city: dict) -> str:
     """Stop areas (one station complex) and stop area groups (linked stations with
     different names, such as Perú, Catedral and Bolívar in Buenos Aires) of the stops."""
-    s, w, n, e = city["bbox"]
-    routes = "|".join(re.escape(r) for r in city["routes"])
-    network = f'["network"~"{city["network_regex"]}"]' if city.get("network_regex") else ""
     return (
-        "[out:json][timeout:180];"
-        f'rel["route"~"^({routes})$"]{network}({s},{w},{n},{e})->.r;'
-        "node(r.r)->.n;way(r.r)->.w;"
+        HEADER + _route_set(city) +
+        'node(r.r)->.n;way(r.r:"platform")->.w;'
         'rel(bn.n)["public_transport"="stop_area"]->.a;rel(bw.w)["public_transport"="stop_area"]->.b;'
         "(.a;.b;)->.sa;.sa out body;"
         'rel(br.sa)["public_transport"="stop_area_group"];out body;'
@@ -105,7 +113,7 @@ def fetch(city: dict, refresh: bool, kind: str = "") -> dict:
     path = CACHE / f"{city['id']}{kind}.json"
     if path.exists() and not refresh:
         return json.loads(path.read_text(encoding="utf-8"))
-    query = stop_area_query(city) if kind == ".areas" else overpass_query(city)
+    query = {".areas": stop_area_query, ".geom": geometry_query}.get(kind, overpass_query)(city)
     body = urllib.parse.urlencode({"data": query}).encode()
     delay = 20
     for attempt in range(7):
@@ -239,6 +247,23 @@ def write_json(path: Path, obj, compact: bool = False) -> None:
 
 # ---------------------------------------------------------------------------- build
 
+def attach_geometry(raw: dict, geom: dict) -> dict:
+    """Copies way geometry from the geometry query onto the relation members, the shape
+    "out geom" would have produced."""
+    ways = {e["id"]: e["geometry"] for e in geom.get("elements", []) if e["type"] == "way" and e.get("geometry")}
+    for e in raw["elements"]:
+        if e["type"] == "relation":
+            for m in e.get("members", []):
+                if m["type"] == "way" and "geometry" not in m and m["ref"] in ways:
+                    m["geometry"] = ways[m["ref"]]
+    return raw
+
+
+def _has_geometry(raw: dict) -> bool:
+    """Caches from the older single-query format already carry geometry."""
+    return any("geometry" in m for e in raw["elements"] if e["type"] == "relation" for m in e.get("members", []))
+
+
 def build_city(city: dict, countries: dict, raw: dict, areas: dict | None = None) -> dict:
     elements = raw["elements"]
     # Stop area membership: stops in one stop_area are one station whatever their names;
@@ -255,6 +280,12 @@ def build_city(city: dict, countries: dict, raw: dict, areas: dict | None = None
     nodes = {e["id"]: e for e in elements if e["type"] == "node"}
     platform_ways = {e["id"]: e for e in elements if e["type"] == "way"}
     routes = {e["id"]: e for e in elements if e["type"] == "relation" and e.get("tags", {}).get("type") == "route"}
+    if city.get("network_regex"):
+        # Applied here too, so a cached download can be refiltered without fetching again.
+        net = re.compile(city["network_regex"])
+        routes = {k: r for k, r in routes.items() if net.search(r["tags"].get("network", ""))}
+    for word in city.get("exclude_name_regex", []):
+        routes = {k: r for k, r in routes.items() if not re.search(word, r["tags"].get("name", ""))}
     masters = [e for e in elements if e["type"] == "relation" and e.get("tags", {}).get("type") == "route_master"]
 
     # Group route variants into lines: by route_master when present, else network + ref/name.
@@ -355,8 +386,8 @@ def build_city(city: dict, countries: dict, raw: dict, areas: dict | None = None
             for m in rel.get("members", []):
                 if m["type"] == "way" and m.get("role", "") in ("", "forward", "backward", "main") and m.get("geometry"):
                     ways[m["ref"]] = [(p["lon"], p["lat"]) for p in m["geometry"]]
-        if not variants:
-            continue
+        if not variants or max(len(v) for v in variants) < 2:
+            continue  # a stray one-stop variant is not a line
         ref = t.get("ref") or ""
         name = t.get("name") or (routes[g["routes"][0]]["tags"].get("name")) or ref
         line_id = slug(f"{city['id']}-{ref or name}")
@@ -553,13 +584,19 @@ def main() -> None:
     failed: list[str] = []
     if not args.manifest_only:
         for i, city in enumerate(selected):
-            cached = (CACHE / f"{city['id']}.json").exists()
+            cached = (CACHE / f"{city['id']}.json").exists() and (CACHE / f"{city['id']}.areas.json").exists()
             print(f"[{i + 1}/{len(selected)}] {city['id']}", file=sys.stderr)
             try:
                 raw = fetch(city, args.refresh)
+                if not _has_geometry(raw):
+                    raw = attach_geometry(raw, fetch(city, args.refresh, kind=".geom"))
             except RuntimeError as exc:
                 # Keep going; the city keeps its previous assets (if any) and can be retried.
                 print(f"  {exc}; skipped", file=sys.stderr)
+                failed.append(city["id"])
+                continue
+            if not any(e["type"] == "relation" for e in raw["elements"]):
+                print(f"  {city['id']}: no route relations matched the query, skipped", file=sys.stderr)
                 failed.append(city["id"])
                 continue
             areas_cached = (CACHE / f"{city['id']}.areas.json").exists()

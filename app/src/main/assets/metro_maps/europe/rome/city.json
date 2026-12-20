@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "rome",
+  "names": {
+    "en": "Rome",
+    "pt-BR": "Roma",
+    "es": "Roma",
+    "fr": "Rome",
+    "de": "Rom",
+    "it": "Roma",
+    "ja": "ローマ",
+    "zh-CN": "罗马"
+  },
+  "country": "IT",
+  "continent": "europe",
+  "systems": [
+    "ATAC",
+    "COTRAL"
+  ],
+  "operators": [
+    "ATAC",
+    "COTRAL"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 4,
+  "stationCount": 87,
+  "interchangeCount": 8,
+  "bounds": [
+    41.71444,
+    12.28221,
+    41.94781,
+    12.70766
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T03:40:48Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

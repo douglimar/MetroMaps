@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "melbourne",
+  "names": {
+    "en": "Melbourne",
+    "pt-BR": "Melbourne",
+    "es": "Melbourne",
+    "fr": "Melbourne",
+    "de": "Melbourne",
+    "it": "Melbourne",
+    "ja": "メルボルン",
+    "zh-CN": "墨尔本"
+  },
+  "country": "AU",
+  "continent": "oceania",
+  "systems": [
+    "PTV - Metropolitan Trains"
+  ],
+  "operators": [
+    "Metro Trains Melbourne",
+    "Keolis Downer"
+  ],
+  "modes": [
+    "train"
+  ],
+  "lineCount": 18,
+  "stationCount": 313,
+  "interchangeCount": 103,
+  "bounds": [
+    -38.37399,
+    144.66002,
+    -37.57863,
+    145.50824
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T05:23:35Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}

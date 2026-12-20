@@ -46,7 +46,33 @@ and legal notes required by the project spec.
 <!-- registry:begin -->
 | City | Country | System | Content | Licence | Collected | Validated |
 |---|---|---|---|---|---|---|
+| Buenos Aires | Argentina | Subte de Buenos Aires | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Melbourne | Australia | PTV - Metropolitan Trains | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Sydney | Australia | Sydney Metro | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Rio de Janeiro | Brazil | Metrô Rio | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| São Paulo | Brazil | Metrô de São Paulo | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Toronto | Canada | TTC | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Santiago | Chile | Metro de Santiago | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Beijing | China | 北京地铁 | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Shanghai | China | 上海地铁, 苏州轨道交通 | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Paris | France | Métro de Paris | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Berlin | Germany | Verkehrsverbund Berlin-Brandenburg | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Hong Kong | Hong Kong | 港鐵 MTR | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Rome | Italy | ATAC, COTRAL | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Tokyo | Japan | 東京メトロ, 都営地下鉄 | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Mexico City | Mexico | STC Metro | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Amsterdam | Netherlands | Stadsvervoer Amsterdam | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
 | Lisbon | Portugal | Metropolitano de Lisboa | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Moscow | Russia | Московский метрополитен | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Singapore | Singapore | Mass Rapid Transit, Singapore Rail | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Seoul | South Korea | 수도권 전철 | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Barcelona | Spain | Metro de Barcelona | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Madrid | Spain | Metro de Madrid | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Bangkok | Thailand | รถไฟฟ้าบีทีเอส, Metropolitan Rapid Transit | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Dubai | United Arab Emirates | Dubai Metro | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| London | United Kingdom | London Underground | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| New York | United States | NYC Subway, PATH, Staten Island Railway | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
+| Washington, D.C. | United States | Washington Metro | Geographic data: lines, stations, track geometry | [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 2026-12-20 | 2026-12-20 |
 <!-- registry:end -->
 
 ## Adding a source

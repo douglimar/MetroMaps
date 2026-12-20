@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "hong_kong",
+  "names": {
+    "en": "Hong Kong",
+    "pt-BR": "Hong Kong",
+    "es": "Hong Kong",
+    "fr": "Hong Kong",
+    "de": "Hongkong",
+    "it": "Hong Kong",
+    "ja": "香港",
+    "zh-CN": "香港"
+  },
+  "country": "HK",
+  "continent": "asia",
+  "systems": [
+    "港鐵 MTR"
+  ],
+  "operators": [
+    "香港鐵路有限公司 MTR Corporation"
+  ],
+  "modes": [
+    "subway"
+  ],
+  "lineCount": 10,
+  "stationCount": 98,
+  "interchangeCount": 23,
+  "bounds": [
+    22.24017,
+    113.9358,
+    22.52958,
+    114.27453
+  ],
+  "dataVersion": "2026.12.20",
+  "osmTimestamp": "2026-12-20T04:40:43Z",
+  "maps": {
+    "geographic": true,
+    "schematic": null
+  }
+}
