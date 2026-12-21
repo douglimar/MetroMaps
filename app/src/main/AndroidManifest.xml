@@ -2,8 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- No permissions yet. INTERNET arrives with advertising (delivery E6) and is never
-         used for maps, search, favorites or navigation. -->
+    <!-- INTERNET comes from the :ads module (docs/ADS.md) and is used only for ads, never
+         by maps, search, favorites or navigation, which work offline. The Mobile Ads SDK
+         also merges in ACCESS_NETWORK_STATE and the advertising id permissions. -->
 
     <application
         android:name=".WorldMetroMapsApplication"
@@ -28,6 +29,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- AdMob app id, set per build type in app/build.gradle.kts. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+        <!-- Start the Mobile Ads SDK and load ads on background threads. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true" />
 
         <!-- Stores the per-app language on Android 12L and older. -->
         <service

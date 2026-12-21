@@ -60,6 +60,8 @@
     <string name="share_chooser">分享城市</string>
     <string name="share_text">%1$s，%2$s\n%3$s\n线路：%4$d · 车站：%5$d\n地图数据 © OpenStreetMap 贡献者 (ODbL)</string>
     <string name="settings_data_sources">数据来源</string>
+    <string name="settings_privacy_options">隐私选项</string>
+    <string name="settings_privacy_options_summary">选择您的数据在广告中的使用方式。</string>
     <string name="settings_osm_attribution">线路、车站和地理地图：© OpenStreetMap 贡献者，依据开放数据库许可 (ODbL 1.0) 提供。</string>
     <plurals name="city_line_count">
         <item quantity="other">%d 条线路</item>

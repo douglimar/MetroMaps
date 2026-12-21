@@ -42,7 +42,7 @@ Or open the folder in Android Studio and run the `app` configuration.
 | `:feature:home` | Home: search and city list |
 | `:feature:explore` | Explore by continent and country |
 | `:feature:favorites` | Favorite cities |
-| `:feature:settings` | Language, data sources, about, offline information |
+| `:feature:settings` | Language, data sources, privacy options, about, offline information |
 | `:feature:city` | City details and line details |
 | `:feature:viewer` | Map viewer screen |
 | `:domain` | Models, repository interfaces, search text rules (pure Kotlin) |
@@ -50,9 +50,10 @@ Or open the folder in Android Studio and run the `app` configuration.
 | `:database` | Room: catalog tables, FTS4 search index, favorites, recents |
 | `:data` | Repository implementations, import, legacy favorites migration, Hilt module |
 | `:maps` | Geographic map composable (Canvas, zoom, pan, station tap) |
+| `:ads` | AdMob banner and consent (User Messaging Platform); the only network use |
 
 Data tooling lives in `tools/osm_pipeline/` and `data/` (city list, countries, licence
-registry). Modules for advertising and privacy are added in later deliveries. See
+registry). Advertising and consent are described in [docs/ADS.md](docs/ADS.md). See
 `docs/CHANGELOG.md`.
 
 ## Languages
@@ -64,5 +65,6 @@ Settings (per-app language, Android 13+ system settings as well).
 ## Configuration that never goes in the repository
 
 `local.properties`, keystores, signing passwords and `google-services.json` are ignored by
-git. Release signing and AdMob identifiers are configured outside the code in later
-deliveries.
+git. Release AdMob identifiers are Gradle properties set outside the repository (see
+[docs/ADS.md](docs/ADS.md)); release signing is configured outside the code in a later
+delivery.

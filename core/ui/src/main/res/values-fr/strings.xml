@@ -60,6 +60,8 @@
     <string name="share_chooser">Partager la ville</string>
     <string name="share_text">%1$s, %2$s\n%3$s\nLignes : %4$d · Stations : %5$d\nDonnées cartographiques © Contributeurs d’OpenStreetMap (ODbL)</string>
     <string name="settings_data_sources">Sources des données</string>
+    <string name="settings_privacy_options">Options de confidentialité</string>
+    <string name="settings_privacy_options_summary">Choisissez comment vos données sont utilisées pour les annonces.</string>
     <string name="settings_osm_attribution">Lignes, stations et plans géographiques : © Contributeurs d’OpenStreetMap, disponibles sous licence Open Database License (ODbL 1.0).</string>
     <plurals name="city_line_count">
         <item quantity="one">%d ligne</item>

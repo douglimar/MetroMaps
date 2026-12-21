@@ -1,5 +1,6 @@
 package br.com.ddmsoftware.metromaps.navigation
 
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Scaffold
@@ -30,11 +31,18 @@ import br.com.ddmsoftware.metromaps.feature.settings.SettingsScreen
 /**
  * App shell. NavigationSuiteScaffold shows a bottom bar on phones and a navigation rail on
  * tablets and in landscape, from the same destinations.
+ *
+ * @param bannerAd ad banner shown under every screen except the map viewer; null when ads
+ *   cannot be shown (no consent yet, or the SDK has not started).
+ * @param onPrivacyOptions opens the ad consent form; null when the person's region needs
+ *   no such option, which hides the entry in Settings.
  */
 @Composable
 fun WorldMetroMapsApp(
     versionName: String,
     navController: NavHostController = rememberNavController(),
+    bannerAd: (@Composable () -> Unit)? = null,
+    onPrivacyOptions: (() -> Unit)? = null,
 ) {
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
@@ -58,50 +66,55 @@ fun WorldMetroMapsApp(
         },
     ) {
         Scaffold { innerPadding ->
-            NavHost(
-                navController = navController,
-                startDestination = TopLevelDestination.HOME.route,
-                modifier = Modifier.padding(innerPadding),
-            ) {
-                val openCity: (String) -> Unit = { navController.navigate(Routes.city(it)) }
-                composable(TopLevelDestination.HOME.route) {
-                    HomeScreen(
-                        CatalogActions(
-                            openCity = openCity,
-                            openLine = { navController.navigate(Routes.line(it)) },
-                            openStation = { cityId, stationId -> navController.navigate(Routes.map(cityId, stationId = stationId)) },
-                        ),
-                    )
-                }
-                composable(TopLevelDestination.EXPLORE.route) { ExploreScreen(onCityClick = openCity) }
-                composable(TopLevelDestination.FAVORITES.route) { FavoritesScreen(onCityClick = openCity) }
-                composable(TopLevelDestination.SETTINGS.route) { SettingsScreen(versionName = versionName) }
-                composable(Routes.CITY, arguments = listOf(navArgument("cityId") { type = NavType.StringType })) {
-                    CityScreen(
-                        onBack = navController::navigateUp,
-                        onOpenMap = { navController.navigate(Routes.map(it)) },
-                        onOpenLine = { navController.navigate(Routes.line(it)) },
-                    )
-                }
-                composable(Routes.LINE, arguments = listOf(navArgument("lineId") { type = NavType.StringType })) {
-                    LineScreen(
-                        onBack = navController::navigateUp,
-                        onOpenOnMap = { cityId, lineId, stationId -> navController.navigate(Routes.map(cityId, lineId, stationId)) },
-                    )
-                }
-                composable(
-                    Routes.MAP,
-                    arguments = listOf(
-                        navArgument("cityId") { type = NavType.StringType },
-                        navArgument("lineId") { type = NavType.StringType; nullable = true; defaultValue = null },
-                        navArgument("stationId") { type = NavType.StringType; nullable = true; defaultValue = null },
-                    ),
+            Column(Modifier.padding(innerPadding)) {
+                NavHost(
+                    navController = navController,
+                    startDestination = TopLevelDestination.HOME.route,
+                    modifier = Modifier.weight(1f),
                 ) {
-                    ViewerScreen(
-                        onBack = navController::navigateUp,
-                        onOpenLine = { navController.navigate(Routes.line(it)) },
-                    )
+                    val openCity: (String) -> Unit = { navController.navigate(Routes.city(it)) }
+                    composable(TopLevelDestination.HOME.route) {
+                        HomeScreen(
+                            CatalogActions(
+                                openCity = openCity,
+                                openLine = { navController.navigate(Routes.line(it)) },
+                                openStation = { cityId, stationId -> navController.navigate(Routes.map(cityId, stationId = stationId)) },
+                            ),
+                        )
+                    }
+                    composable(TopLevelDestination.EXPLORE.route) { ExploreScreen(onCityClick = openCity) }
+                    composable(TopLevelDestination.FAVORITES.route) { FavoritesScreen(onCityClick = openCity) }
+                    composable(TopLevelDestination.SETTINGS.route) { SettingsScreen(versionName = versionName, onPrivacyOptions = onPrivacyOptions) }
+                    composable(Routes.CITY, arguments = listOf(navArgument("cityId") { type = NavType.StringType })) {
+                        CityScreen(
+                            onBack = navController::navigateUp,
+                            onOpenMap = { navController.navigate(Routes.map(it)) },
+                            onOpenLine = { navController.navigate(Routes.line(it)) },
+                        )
+                    }
+                    composable(Routes.LINE, arguments = listOf(navArgument("lineId") { type = NavType.StringType })) {
+                        LineScreen(
+                            onBack = navController::navigateUp,
+                            onOpenOnMap = { cityId, lineId, stationId -> navController.navigate(Routes.map(cityId, lineId, stationId)) },
+                        )
+                    }
+                    composable(
+                        Routes.MAP,
+                        arguments = listOf(
+                            navArgument("cityId") { type = NavType.StringType },
+                            navArgument("lineId") { type = NavType.StringType; nullable = true; defaultValue = null },
+                            navArgument("stationId") { type = NavType.StringType; nullable = true; defaultValue = null },
+                        ),
+                    ) {
+                        ViewerScreen(
+                            onBack = navController::navigateUp,
+                            onOpenLine = { navController.navigate(Routes.line(it)) },
+                        )
+                    }
                 }
+                // The map viewer keeps the whole screen: an ad next to pan and zoom gestures
+                // invites accidental clicks.
+                if (bannerAd != null && backStackEntry?.destination?.route != Routes.MAP) bannerAd()
             }
         }
     }

@@ -9,6 +9,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.CloudOff
 import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.PrivacyTip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
@@ -33,11 +34,15 @@ import br.com.ddmsoftware.metromaps.core.ui.R
 /**
  * Settings. The language choice uses the per-app language API, which stores the choice
  * itself and applies it on every launch, offline.
+ *
+ * @param onPrivacyOptions opens the ad consent form. Null where the law requires no such
+ *   option, which hides the entry.
  */
 @Composable
 fun SettingsScreen(
     versionName: String,
     modifier: Modifier = Modifier,
+    onPrivacyOptions: (() -> Unit)? = null,
 ) {
     var current by remember {
         mutableStateOf(AppLanguage.fromTag(AppCompatDelegate.getApplicationLocales().toLanguageTags().substringBefore(',')))
@@ -90,6 +95,17 @@ fun SettingsScreen(
                 supportingContent = { Text(stringResource(R.string.settings_osm_attribution)) },
             ) {
                 Text(stringResource(R.string.settings_data_sources))
+            }
+        }
+        if (onPrivacyOptions != null) {
+            item {
+                ListItem(
+                    modifier = Modifier.clickable(onClick = onPrivacyOptions),
+                    leadingContent = { Icon(Icons.Outlined.PrivacyTip, contentDescription = null) },
+                    supportingContent = { Text(stringResource(R.string.settings_privacy_options_summary)) },
+                ) {
+                    Text(stringResource(R.string.settings_privacy_options))
+                }
             }
         }
         item {

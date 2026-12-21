@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0.0-dev: delivery E6, advertising (unreleased)
+
+- New `:ads` module: Google Mobile Ads 25.6.0 and User Messaging Platform 4.0.0.
+- Consent gathered with UMP on every start; the Mobile Ads SDK starts, off the main
+  thread, only when consent allows it. "Privacy options" in Settings where the region
+  requires it.
+- Anchored adaptive banner under every screen except the map viewer; it takes no space
+  until an ad loads, so the app looks unchanged offline.
+- `INTERNET` permission, used only by ads. AdMob app id in the manifest from the build
+  type; debug builds always use Google's test ids, and `bundleRelease` refuses to build
+  without real ones (set outside the repository).
+- Docs: `ADS.md`.
+
 ## 2.0.0-dev: delivery E3, maps and data (unreleased)
 
 - Offline catalog of metro systems built from OpenStreetMap (ODbL 1.0) by

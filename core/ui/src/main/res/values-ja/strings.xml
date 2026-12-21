@@ -60,6 +60,8 @@
     <string name="share_chooser">都市を共有</string>
     <string name="share_text">%1$s、%2$s\n%3$s\n路線: %4$d · 駅: %5$d\n地図データ © OpenStreetMap 貢献者 (ODbL)</string>
     <string name="settings_data_sources">データの出典</string>
+    <string name="settings_privacy_options">プライバシー オプション</string>
+    <string name="settings_privacy_options_summary">広告でのデータの使用方法を選択します。</string>
     <string name="settings_osm_attribution">路線・駅・地理的地図: © OpenStreetMap 貢献者、Open Database License (ODbL 1.0) で提供。</string>
     <plurals name="city_line_count">
         <item quantity="other">%d 路線</item>
