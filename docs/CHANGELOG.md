@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0-dev: new logo (unreleased)
+
+- New original logo: a metro train arriving on three map lines, with interchange stations
+  as headlights. Replaces the provisional launcher icon (adaptive, monochrome and legacy
+  PNG) and the splash screen mark, which now sits on a blue disc in light and dark theme.
+- Logo sources in `docs/brand/`: SVG, 1024 px PNG and the 512 px Play Store icon.
+
 ## 2.0.0-dev: delivery E3, maps and data (unreleased)
 
 - Offline catalog of metro systems built from OpenStreetMap (ODbL 1.0) by

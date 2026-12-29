@@ -1,31 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Provisional World Metro Maps mark: three lines meeting at one interchange.
-     The final identity is designed in delivery E8. -->
+<!-- World Metro Maps mark: a metro train arriving on three map lines. The headlights
+     are interchange stations. Source: docs/brand/logo.svg -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:pathData="M34,76 L54,54 L54,32"
-        android:strokeWidth="7"
-        android:strokeColor="@color/wmm_line_blue"
-        android:strokeLineCap="round"
+        android:pathData="M44,60 L44,70 L0,114"
+        android:strokeWidth="6"
+        android:strokeColor="@color/wmm_logo_teal"
         android:strokeLineJoin="round" />
     <path
-        android:pathData="M32,54 L54,54 L76,40"
-        android:strokeWidth="7"
-        android:strokeColor="@color/wmm_signal_teal"
-        android:strokeLineCap="round"
+        android:pathData="M64,60 L64,70 L108,114"
+        android:strokeWidth="6"
+        android:strokeColor="@color/wmm_logo_amber"
         android:strokeLineJoin="round" />
     <path
-        android:pathData="M54,54 L74,74"
-        android:strokeWidth="7"
-        android:strokeColor="@color/wmm_platform_amber"
-        android:strokeLineCap="round" />
+        android:pathData="M54,60 L54,114"
+        android:strokeWidth="6"
+        android:strokeColor="@color/wmm_logo_sky"
+        android:strokeLineJoin="round" />
     <path
-        android:pathData="M54,54m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"
-        android:fillColor="#FFFFFF"
-        android:strokeWidth="4"
-        android:strokeColor="#191C20" />
+        android:pathData="M35.6,38.22 C35.6,29.02 42.96,25.34 54,25.34 C65.04,25.34 72.4,29.02 72.4,38.22 L72.4,61.22 A6.44,6.44 0 0 1 65.96,67.66 L42.04,67.66 A6.44,6.44 0 0 1 35.6,61.22 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M40.2,39.14 C40.2,35.46 42.04,34.54 44.8,34.54 L63.2,34.54 C65.96,34.54 67.8,35.46 67.8,39.14 L67.8,46.5 A2.76,2.76 0 0 1 65.04,49.26 L42.96,49.26 A2.76,2.76 0 0 1 40.2,46.5 Z"
+        android:fillColor="@color/wmm_logo_navy" />
+    <path
+        android:pathData="M49.4,28.74 L58.6,28.74 A1.2,1.2 0 0 1 58.6,31.14 L49.4,31.14 A1.2,1.2 0 0 1 49.4,28.74 Z"
+        android:fillColor="@color/wmm_logo_navy" />
+    <path
+        android:pathData="M43.88,56.99 L64.12,56.99 A1.47,1.47 0 0 1 64.12,59.93 L43.88,59.93 A1.47,1.47 0 0 1 43.88,56.99 Z"
+        android:fillColor="@color/wmm_logo_navy" />
+    <path
+        android:pathData="M39.65,58.46 a4.23,4.23 0 1 1 8.46,0 a4.23,4.23 0 1 1 -8.46,0 Z M59.89,58.46 a4.23,4.23 0 1 1 8.46,0 a4.23,4.23 0 1 1 -8.46,0 Z"
+        android:fillColor="@color/wmm_logo_navy" />
+    <path
+        android:pathData="M41.86,58.46 a2.02,2.02 0 1 1 4.05,0 a2.02,2.02 0 1 1 -4.05,0 Z M62.1,58.46 a2.02,2.02 0 1 1 4.05,0 a2.02,2.02 0 1 1 -4.05,0 Z"
+        android:fillColor="#FFFFFF" />
 </vector>
