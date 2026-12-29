@@ -2,8 +2,9 @@
 <resources>
     <color name="wmm_background">#F9F9FF</color>
     <color name="wmm_splash_background">#F9F9FF</color>
-    <color name="wmm_icon_background">#FFFFFF</color>
-    <color name="wmm_line_blue">#1F4E8C</color>
-    <color name="wmm_signal_teal">#00897B</color>
-    <color name="wmm_platform_amber">#E08A00</color>
+    <color name="wmm_icon_background">#1F4E8C</color>
+    <color name="wmm_logo_navy">#12284A</color>
+    <color name="wmm_logo_teal">#1FB5A3</color>
+    <color name="wmm_logo_amber">#FFA726</color>
+    <color name="wmm_logo_sky">#A9C7FF</color>
 </resources>
