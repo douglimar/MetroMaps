@@ -12,7 +12,7 @@ the app. Ads are the only feature that uses the network.
 > licensed schematic maps (E5). Not ready for publication.
 
 Map data © OpenStreetMap contributors, available under the
-[Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). See
+[Open Database License](dhttps://opendatacommons.org/licenses/odbl/1-0/). See
 [docs/DATA_SOURCES_AND_LICENSES.md](docs/DATA_SOURCES_AND_LICENSES.md) and
 [docs/OFFLINE_MAPS.md](docs/OFFLINE_MAPS.md).
 
